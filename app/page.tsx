@@ -1,24 +1,24 @@
 const latestPosts = [
   {
-    slug: "/blog/mesh-wlan-router-repeater-guide/",
-    title: "Mesh-WLAN, Router oder Repeater? Der WLAN-Ausbau-Guide",
-    excerpt: "Schlechtes WLAN in bestimmten Zimmern? Mesh-System, Repeater oder Powerline-Adapter im Vergleich.",
-    category: "Elektronik & Technik",
-    date: "9. September 2026",
-  },
-  {
-    slug: "/blog/babyschlafsack-tog-wert-guide/",
-    title: "Babyschlafsack kaufen: Welcher TOG-Wert für welche Jahreszeit?",
-    excerpt: "Wie der TOG-Wert mit Raumtemperatur zusammenhängt und wie viele Schlafsäcke du wirklich brauchst.",
+    slug: "/blog/kindersitz-kaufen-i-size-guide/",
+    title: "Kindersitz kaufen: i-Size, Größen und Einbau",
+    excerpt: "Pflicht, UN R129, Sitzarten und Einbau verständlich erklärt.",
     category: "Familie & Kinder",
-    date: "9. September 2026",
+    date: "4. Dezember 2026",
   },
   {
-    slug: "/blog/umstandsmode-kaufen-guide/",
-    title: "Umstandsmode kaufen: Welche Teile sich wirklich lohnen",
-    excerpt: "Umstands- und Stillmode, die über die Schwangerschaft hinaus nutzbar bleibt – worauf du achten solltest.",
+    slug: "/blog/rc-auto-flugzeug-kaufen-guide/",
+    title: "RC-Auto, Flugzeug oder Boot richtig wählen",
+    excerpt: "Alter, 2,4 GHz, Akku und Flugregeln: ferngesteuerte Modelle mit Preisbeispielen.",
+    category: "Familie & Kinder",
+    date: "4. Dezember 2026",
+  },
+  {
+    slug: "/blog/blusen-kaufen-schnitt-material-guide/",
+    title: "Blusen kaufen: Schnitt, Stoff und Anlass",
+    excerpt: "Hemdbluse, Longbluse oder Blusen-Shirt, mit festlichen Kombinationen.",
     category: "Mode & Kleidung",
-    date: "9. September 2026",
+    date: "4. Dezember 2026",
   },
 ];
 

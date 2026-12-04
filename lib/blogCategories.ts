@@ -72,6 +72,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Vom Alltagslook bis zum großen Anlass – Kleidung richtig auswählen.",
     pgLink: "damenmode",
     posts: [
+      { slug: "blusen-kaufen-schnitt-material-guide", title: "Blusen kaufen: Schnitt, Stoff und Anlass", excerpt: "Hemdbluse, Longbluse oder Blusen-Shirt: Schnitt, Stoff, Größe und festliche Kombinationen.", date: "4. Dezember 2026", readTime: "6 Min.", pgLink: "blusen" },
       { slug: "damenhosen-kaufen-passform-laenge-guide", title: "Damenhosen kaufen: Passform, Länge und Stoff", excerpt: "Slim, Straight, Wide oder Comfort Fit: So findest du Schnitt, Länge und Stoff, die zu dir und zum Anlass passen.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "damenhosen" },
       { slug: "damenpullover-kaufen-material-pflege-guide", title: "Damenpullover kaufen: Material, Passform und Pflege", excerpt: "Merino, Kaschmir oder Mischgewebe: So wählst du den passenden Pullover und pflegst Strick richtig.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "damenpullover" },
       { slug: "abendkleid-cocktailkleid-kaufen-ratgeber", title: "Welches Kleid für welchen Anlass? Cocktailparty bis Gala", excerpt: "Cocktailparty, Hochzeit oder Gala – welches Kleid passt zu welchem Anlass? Schnitt, Länge und Farbe richtig wählen.", date: "29. Juli 2026", readTime: "10 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "kleider" },
@@ -223,6 +224,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Schulstart, Kita-Ausstattung und alles rund ums Familienleben im Kaufberatungs-Check.",
     pgLink: "baby-world",
     posts: [
+      { slug: "kindersitz-kaufen-i-size-guide", title: "Kindersitz kaufen: i-Size, Größen und Einbau", excerpt: "Pflicht, UN R129, Sitzarten und Einbau: worauf es beim Kindersitz ankommt.", date: "4. Dezember 2026", readTime: "7 Min.", pgLink: "kindersitze" },
+      { slug: "rc-auto-flugzeug-kaufen-guide", title: "RC-Auto, Flugzeug oder Boot richtig wählen", excerpt: "Alter, 2,4 GHz, Akku und Flugregeln: ferngesteuerte Modelle mit Preisbeispielen.", date: "4. Dezember 2026", readTime: "6 Min.", pgLink: "modellbau-rc" },
       { slug: "schulstart-kita-ratgeber", title: "Schulanfang Checkliste 2026: Was dein Kind wirklich braucht", excerpt: "Schulranzen, Stifte, Babytrage & mehr: Die komplette Checkliste für Schulanfang und Kita-Start – mit Preisvergleich, damit du nicht zu viel zahlst.", date: "26. August 2026", readTime: "8 Min.", featured: true, pgLink: "taschen-koffer,buero-schreibwaren,laptops,baby-ausstattung" },
       { slug: "spielzeug-kaufen-sicherheit-alter", title: "Spielzeug kaufen: Altersfreigabe, Sicherheit und Prüfzeichen im Überblick", excerpt: "GS-Zeichen, Altersfreigabe und Kleinteile — worauf es beim Spielzeugkauf wirklich ankommt.", date: "30. August 2026", readTime: "10 Min.", updated: "5. Oktober 2026", pgLink: "spielzeug" },
       { slug: "kinderwagen-kaufen-typ-guide", title: "Kinderwagen kaufen: Buggy, Kombikinderwagen oder Geschwisterwagen?", excerpt: "Welcher Kinderwagen-Typ wirklich zu eurem Alltag passt, worauf du beim Kauf achten solltest und wo sich ein Trio-Set lohnt, mit Preisvergleich.", date: "9. September 2026", readTime: "10 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "kinderwagen-unterwegs" },
@@ -256,7 +259,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     posts: [
       { slug: "muttertag-geschenkideen", title: "Muttertag-Geschenke: Ideen nach Budget", excerpt: "Schmuck, Kosmetik oder Schokolade? Geschenkideen für den Muttertag nach Budget – mit Preisvergleich.", date: "1. September 2026", readTime: "6 Min.", featured: true, pgLink: "schmuck,kosmetik-beauty,suesswaren" },
       { slug: "ostern-geschenkideen-osternest", title: "Osternest füllen: Geschenkideen für jeden", excerpt: "Schokolade, kleines Spielzeug oder beides? So füllst du das Osternest richtig – mit Preisvergleich.", date: "1. September 2026", readTime: "6 Min.", featured: true, pgLink: "suesswaren,spielzeug" },
-      { slug: "weihnachtsgeschenke-ideen-guide", title: "Weihnachtsgeschenke: Ideen nach Budget", excerpt: "Schmuck, Kopfhörer oder Naschereien? Geschenkideen für Weihnachten nach Budget und Empfänger – mit Preisvergleich.", date: "1. September 2026", readTime: "9 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "schmuck,kopfhoerer-lautsprecher,suesswaren" },
+      { slug: "weihnachtsgeschenke-ideen-guide", title: "Weihnachtsgeschenke: Ideen nach Budget", excerpt: "Schmuck, Kopfhörer oder Naschereien? Geschenkideen für Weihnachten nach Budget und Empfänger – mit Preisvergleich.", date: "1. September 2026", readTime: "9 Min.", updated: "4. Dezember 2026", featured: true, pgLink: "schmuck,kopfhoerer-lautsprecher,suesswaren" },
       { slug: "hochzeitsgeschenke-brautpaar-gaeste", title: "Hochzeit planen: Brautkleid, Schmuck und Geschenke im Preisvergleich", excerpt: "Vom Brautkleid über Schmucksets bis zu Gastgeschenken – was für Brautpaar, Gäste und Ausstatter wirklich zählt, mit Preisvergleich.", date: "9. September 2026", readTime: "7 Min.", featured: true, pgLink: "brautkleider,schmuck,suesswaren" },
     ],
   },

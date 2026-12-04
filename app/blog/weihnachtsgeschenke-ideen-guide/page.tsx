@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     url: "https://www.preisgucken.com/blog/weihnachtsgeschenke-ideen-guide/",
     type: "article",
     publishedTime: "2026-09-01",
-    modifiedTime: "2026-10-05",
+    modifiedTime: "2026-12-04",
     images: [{ url: "https://www.preisgucken.com/opengraph-image/", width: 1200, height: 630, alt: "Weihnachtsgeschenke: Ideen nach Budget" }],
   },
   alternates: { canonical: "https://www.preisgucken.com/blog/weihnachtsgeschenke-ideen-guide/" },
@@ -37,7 +37,7 @@ const jsonLd = {
   image: "https://www.preisgucken.com/opengraph-image/",
   headline: "Weihnachtsgeschenke: Ideen nach Budget",
   datePublished: "2026-09-01",
-  dateModified: "2026-10-05",
+  dateModified: "2026-12-04",
   author: { "@type": "Organization", name: "Preisgucken" },
   publisher: {
     "@type": "Organization",
@@ -66,7 +66,7 @@ export default function WeihnachtsgeschenkeIdeenPage() {
           </p>
           <div className="d-flex gap-3 small text-muted mt-3">
             <span>📅 1. September 2026</span>
-            <span>🔄 Aktualisiert: 5. Oktober 2026</span>
+            <span>🔄 Aktualisiert: 4. Dezember 2026</span>
             <span>⏱ 9 Min. Lesezeit</span>
             <span>✍️ Preisgucken-Redaktion</span>
           </div>
@@ -168,7 +168,7 @@ export default function WeihnachtsgeschenkeIdeenPage() {
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du beim Kauf achten solltest</h2>
           <ol>
-            <li><strong>Früh bestellen statt im Dezember-Stress:</strong> Wer schon im November kauft, umgeht sowohl Lieferengpässe als auch die typischen Preisanstiege kurz vor Heiligabend.</li>
+            <li><strong>Nicht bis zuletzt warten:</strong> Wer jetzt bestellt, hat mehr Auswahl und mehr Spielraum, falls sich eine Lieferung verzögert.</li>
             <li><strong>Rückgaberecht prüfen:</strong> Gerade bei Elektronik und Schmuck als Geschenk lohnt sich ein Blick auf die Rückgabefrist, falls Größe oder Modell nicht passen.</li>
             <li><strong>Nicht nach Preis allein schenken:</strong> Ein kleineres, gut ausgewähltes Geschenk kommt oft besser an als ein teureres, das am Empfänger vorbeigeht.</li>
           </ol>
@@ -215,6 +215,17 @@ export default function WeihnachtsgeschenkeIdeenPage() {
             etwas auszuwählen, das nicht nach Verlegenheitsgeschenk aussieht. Eine kleine, hochwertige
             Sache schlägt dabei fast immer die Großpackung aus dem Supermarkt-Regal.
           </p>
+        </section>
+
+        <section className="mb-5">
+          <h2 className="fw-bold h4 mb-3">Weitere Ideen und Aktionen im Dezember</h2>
+          <ul>
+            <li><strong>Für kleine und große Bastler:</strong> Ein ferngesteuertes Mini-Fahrzeug gab es am 4. Dezember 2026 ab rund 12 €, ein RC-Flugzeug ab rund 38 €. Worauf es ankommt, steht im <a href="/blog/rc-auto-flugzeug-kaufen-guide/">RC-Ratgeber</a>.</li>
+            <li><strong>Für Modefans:</strong> Blusen starteten am selben Tag bei rund 15 € für ein Blusen-Shirt. Mehr im <a href="/blog/blusen-kaufen-schnitt-material-guide/">Blusen-Ratgeber</a>.</li>
+            <li><strong>Für junge Familien:</strong> Ein Kindersitz ist ein großes Geschenk, das man vorher mit den Eltern abstimmen sollte. Orientierung gibt der <a href="/blog/kindersitz-kaufen-i-size-guide/">Kindersitz-Ratgeber</a>.</li>
+            <li><strong>Gutscheine:</strong> Welche Codes gerade gelten, inklusive Bedingungen und Ablaufdatum, zeigt die <a href="https://www.preisgucken.de/gutscheine" target="_blank" rel="noopener">Gutscheinseite von Preisgucken.de</a>.</li>
+          </ul>
+          <p className="small text-muted">Preisbeispiele mit Stand 4. Dezember 2026; Preise und Verfügbarkeit ändern sich laufend.</p>
         </section>
 
         <section className="mb-5">
