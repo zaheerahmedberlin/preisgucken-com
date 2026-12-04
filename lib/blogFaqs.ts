@@ -6,6 +6,24 @@
 export type Faq = { q: string; a: string };
 
 export const BLOG_FAQS: Record<string, Faq[]> = {
+  "rc-auto-flugzeug-kaufen-guide": [
+    { q: "Ab welchem Alter ist ein RC-Auto geeignet?", a: "Das hängt vom Modell ab. Verlass dich auf die Altersangabe des Herstellers: Es gibt einfache Fahrzeuge für Kinder und schnelle Modelle, die erst ab 14 Jahren empfohlen werden." },
+    { q: "Was bedeutet 2,4 GHz bei der Fernsteuerung?", a: "Das ist der Funkbereich, in dem Sender und Empfänger arbeiten. Mehrere Fahrzeuge können damit in der Regel gleichzeitig betrieben werden." },
+    { q: "Brauche ich für ein RC-Flugzeug eine Versicherung?", a: "Flugmodelle zählen zu den Luftfahrzeugen, für deren Halter das Luftverkehrsgesetz eine Haftpflichtversicherung vorschreibt. Frage bei deiner Versicherung nach, ob Flugmodelle eingeschlossen sind." },
+    { q: "Was heißt RTR oder RTF?", a: "Ready to Run beziehungsweise Ready to Fly: Das Modell ist weitgehend fahr- oder flugfertig. Prüfe trotzdem, ob Akku, Ladegerät und Batterien für die Fernsteuerung enthalten sind." },
+  ],
+  "blusen-kaufen-schnitt-material-guide": [
+    { q: "Welche Bluse eignet sich für festliche Anlässe?", a: "Eine einfarbige, gut fallende Bluse, etwa aus Seide oder Viskose, lässt sich mit Schmuck, Blazer und dunkler Hose schnell festlich kombinieren." },
+    { q: "Was ist eine Longbluse?", a: "Eine Bluse, die über die Hüfte reicht. Sie wird meist offen über schmalen Hosen oder Leggings getragen." },
+    { q: "Wie finde ich die richtige Blusengröße?", a: "Miss die Brustweite an der stärksten Stelle und vergleiche mit der Größentabelle des Shops. Achte auf Schulterbreite und darauf, dass die Knopfleiste im Sitzen nicht spannt." },
+    { q: "Welcher Stoff knittert wenig?", a: "Polyester und viele Mischgewebe knittern wenig. Baumwolle und Leinen knittern stärker, fühlen sich dafür oft luftiger an." },
+  ],
+  "kindersitz-kaufen-i-size-guide": [
+    { q: "Bis wann braucht ein Kind einen Kindersitz?", a: "In Deutschland gilt die Pflicht für Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind. Sie endet, wenn eine der beiden Grenzen erreicht ist." },
+    { q: "Darf ich einen alten R44-Sitz weiter benutzen?", a: "Nach Angaben des ADAC ist derzeit kein Verwendungsverbot geplant. Neu verkauft werden nur noch Sitze nach UN R129." },
+    { q: "Wie lange soll ein Baby rückwärts fahren?", a: "Bei Sitzen nach UN R129 dürfen Kinder bis 15 Monate nicht in Fahrtrichtung befördert werden. Der ADAC empfiehlt rückwärtsgerichtetes Fahren möglichst bis etwa zwei Jahre." },
+    { q: "Brauche ich Isofix?", a: "Isofix erleichtert den festen Einbau, ist aber nur bei passendem Fahrzeug und Sitz möglich. Es gibt auch Sitze, die mit dem Fahrzeuggurt befestigt werden. Prüfe die Herstellerangaben." },
+  ],
   "damenhosen-kaufen-passform-laenge-guide": [
     { q: "Welche Hosenform passt zu welcher Figur?", a: "Straight und Tapered sind vielseitig und passen zu vielen Figuren; Wide Leg gleicht Hüfte und Oberschenkel optisch aus, Slim betont das Bein. Entscheidend ist, dass Bund und Oberschenkel bequem sitzen." },
     { q: "Was bedeutet 7/8-Hose?", a: "Eine 7/8-Hose endet etwas über dem Knöchel und streckt das Bein optisch. Sie passt gut zu Ballerinas, Loafern und Sandalen." },
