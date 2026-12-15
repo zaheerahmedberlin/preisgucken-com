@@ -1,23 +1,23 @@
 const latestPosts = [
   {
+    slug: "/blog/waermflasche-heizdecke-kaufen-guide/",
+    title: "Wärmflasche oder Heizdecke: Vergleich und Sicherheit",
+    excerpt: "Welche Wärmequelle passt, wie du sie sicher nutzt und was sie kostet.",
+    category: "Möbel & Wohnen",
+    date: "15. Dezember 2026",
+  },
+  {
+    slug: "/blog/basteln-mit-kindern-winter-bastelbedarf-guide/",
+    title: "Basteln mit Kindern im Winter: Bastelbedarf im Überblick",
+    excerpt: "Sets, Materialien, Preise und Sicherheit für den Bastelnachmittag.",
+    category: "Familie & Kinder",
+    date: "15. Dezember 2026",
+  },
+  {
     slug: "/blog/technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet/",
     title: "Technik-Geschenke zu Weihnachten 2026: Was gefragt ist",
     excerpt: "Bitkom-Zahlen, Preisbeispiele nach Budget und Last-minute-Tipps.",
     category: "Anlässe & Geschenke",
-    date: "15. Dezember 2026",
-  },
-  {
-    slug: "/blog/smartwatch-kaufen-apple-watch-fitnesstracker-guide/",
-    title: "Smartwatch kaufen: Apple Watch oder Tracker?",
-    excerpt: "Kompatibilität, Akku, Abos und Preisbeispiele im Überblick.",
-    category: "Elektronik & Technik",
-    date: "15. Dezember 2026",
-  },
-  {
-    slug: "/blog/heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide/",
-    title: "Heimtrainer kaufen: Bike, Ergometer, Rudergerät",
-    excerpt: "Typen, Kaufkriterien und Preisbeispiele für den Trainingsstart.",
-    category: "Sport & Fitness",
     date: "15. Dezember 2026",
   },
 ];

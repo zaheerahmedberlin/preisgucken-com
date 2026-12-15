@@ -6,6 +6,18 @@
 export type Faq = { q: string; a: string };
 
 export const BLOG_FAQS: Record<string, Faq[]> = {
+  "basteln-mit-kindern-winter-bastelbedarf-guide": [
+    { q: "Welches Grundmaterial brauche ich zum Basteln mit Kindern?", a: "Kinderschere, Kleber, Stifte oder Farben, Papier oder Karton und eine abwischbare Unterlage genügen für die meisten Ideen." },
+    { q: "Worauf achte ich bei der Altersangabe von Bastelsets?", a: "Hinweise, die mit „Achtung“ beginnen, etwa „Nicht für Kinder unter 36 Monaten verwenden“, zeigen laut Verbraucherzentrale, dass das Produkt für Kinder unter drei Jahren nicht geeignet ist." },
+    { q: "Ist das CE-Zeichen ein Prüfzeichen?", a: "Nein. Laut Verbraucherzentrale ist das CE-Zeichen eine Herstellererklärung. Aussagekräftiger ist das GS-Zeichen („Geprüfte Sicherheit“), das eine Prüfstelle vergibt." },
+    { q: "Wie spare ich bei Bastelmaterial?", a: "Vergleiche den Preis pro Stück statt pro Set, kaufe Grundmaterial in großen Packungen und nutze Material für mehrere Anlässe." },
+  ],
+  "waermflasche-heizdecke-kaufen-guide": [
+    { q: "Darf ich kochendes Wasser in eine Wärmflasche füllen?", a: "Nein. ÖKO-TEST warnt davor und nennt als Obergrenze 50 °C für Erwachsene und 40 °C für kleine Kinder." },
+    { q: "Wie voll darf eine Wärmflasche sein?", a: "Laut ÖKO-TEST genügen etwa drei Viertel. Die Luft sollte vor dem Verschließen herausgedrückt werden." },
+    { q: "Wie lange hält eine Wärmflasche?", a: "Nach Angabe von ÖKO-TEST in der Regel zwei bis fünf Jahre nach dem Produktionsdatum, das auf dem Produkt steht. Bei Rissen oder porösen Stellen sollte sie sofort ersetzt werden." },
+    { q: "Worauf achte ich bei einer Heizdecke?", a: "Auf Abschaltautomatik, Überhitzungsschutz, ein Prüfzeichen wie das GS-Zeichen und die Waschhinweise des Herstellers. Stiftung Warentest berichtet, dass fast alle getesteten Modelle eine Abschaltautomatik haben." },
+  ],
   "technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet": [
     { q: "Welche Technik wird zu Weihnachten 2026 am häufigsten gekauft?", a: "Laut Bitkom-Umfrage vom 10. Dezember 2026 liegen Smartwatches mit 29 Prozent vorn, gefolgt von Kopfhörern und Sprachassistenten mit je 19 Prozent sowie Tablets mit 17 Prozent." },
     { q: "Wie viele Deutsche kaufen Technik zu Weihnachten?", a: "63 Prozent wollen laut Bitkom Elektronikprodukte zu Weihnachten verschenken oder sich selbst anschaffen." },
