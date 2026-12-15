@@ -6,6 +6,30 @@
 export type Faq = { q: string; a: string };
 
 export const BLOG_FAQS: Record<string, Faq[]> = {
+  "laptop-kaufen-prozessor-ram-akku-guide": [
+    { q: "Wie viel Arbeitsspeicher braucht ein Laptop?", a: "Als Faustregel sind 8 GB knapp bemessen und 16 GB für die nächsten Jahre komfortabel. Bei dünnen Geräten ist der Speicher oft fest verbaut, kaufe ihn dann gleich großzügig." },
+    { q: "Worauf sollte ich beim Laptop-Preisvergleich achten?", a: "Vergleiche die genaue Modell- oder Artikelnummer, Arbeitsspeicher, SSD, Tastaturlayout und Zustand. Gleich benannte Modelle gibt es in vielen Ausstattungen." },
+    { q: "Lohnt sich ein gebrauchter Laptop?", a: "Das kann das Budget schonen, wenn Zustand, Zubehör und Garantie klar benannt sind. Prüfe die Rückgabebedingungen des Shops." },
+    { q: "Gilt das Widerrufsrecht auch für Laptops?", a: "Beim Kauf im Online-Handel gilt in der Regel ein gesetzliches Widerrufsrecht von 14 Tagen, mit Ausnahmen etwa für individuell angefertigte Waren. Lies die Bedingungen des Shops." },
+  ],
+  "macbook-kaufen-air-pro-neo-guide": [
+    { q: "Air oder Pro: Welches MacBook passt?", a: "Für Surfen, Office, Videokonferenzen und Studium reicht in der Regel ein Air. Zum Pro greifst du bei regelmäßigem Videoschnitt, großen Bildbibliotheken, Entwicklung oder langer hoher Last." },
+    { q: "Kann ich Arbeitsspeicher und SSD beim MacBook später aufrüsten?", a: "In der Regel nicht, beides ist bei aktuellen MacBooks fest verbaut. Wähle die Größe deshalb beim Kauf großzügig." },
+    { q: "Warum kostet dasselbe MacBook bei Shops unterschiedlich viel?", a: "Häufig unterscheiden sich Konfiguration, Chip-Variante und Tastaturlayout. Vergleiche Titel und Datenblatt genau." },
+    { q: "Worauf achte ich beim Gebrauchtkauf?", a: "Auf Zustand, Akku, Zubehör, Garantie und darauf, dass das Gerät von der Apple-ID des Vorbesitzers abgemeldet ist." },
+  ],
+  "iphone-zubehoer-kaufen-magsafe-ladegeraet-schutzglas": [
+    { q: "Passt iPhone-Zubehör auf jedes Modell?", a: "Nein. Hüllen, Schutzgläser und Kameralinsenschutz sind modellspezifisch. Achte auf die genaue Bezeichnung, etwa Pro oder Pro Max." },
+    { q: "Was ist MagSafe?", a: "MagSafe nutzt Magnete für Ladegeräte und Halterungen. Eine MagSafe-Hülle hat eingebaute Magnete, ein Magnetring rüstet Hüllen ohne Magnete nach. Nicht jedes iPhone unterstützt MagSafe." },
+    { q: "Schutzglas oder Folie?", a: "Schutzglas fühlt sich wie das Originaldisplay an und schützt besser vor Kratzern. Folie ist dünner und günstiger, schützt aber schwächer." },
+    { q: "Brauche ich ein starkes Netzteil für mein iPhone?", a: "Mehr Watt bedeuten nicht automatisch schnelleres Laden. Maßgeblich ist, was das Gerät aufnimmt; die Herstellerangaben nennen die unterstützte Leistung." },
+  ],
+  "tablet-kaufen-ipad-android-surface-guide": [
+    { q: "iPad, Android oder Windows-Tablet?", a: "iPads sind eng mit iPhone und Mac verzahnt, Android-Tablets gibt es in vielen Preisklassen, Windows-Tablets bieten volle Desktop-Programme und sind meist am teuersten." },
+    { q: "Brauche ich ein Tablet mit Mobilfunk?", a: "Nur, wenn du unterwegs ohne WLAN oder Handy-Hotspot online sein willst. Mobilfunk braucht einen Tarif oder eine eSIM und kostet beim Gerät Aufpreis." },
+    { q: "Lässt sich der Speicher eines Tablets erweitern?", a: "Meist nicht. Wähle die Speichergröße beim Kauf so, dass sie für Apps, Fotos und Downloads reicht." },
+    { q: "Woran erkenne ich unseriöse Tablet-Angebote?", a: "Etwa an unplausiblen Speichergrößen für den Preis, Markennamen ohne Herstellerseite, fehlenden Garantieinformationen und überladenen Titeln." },
+  ],
   "rc-auto-flugzeug-kaufen-guide": [
     { q: "Ab welchem Alter ist ein RC-Auto geeignet?", a: "Das hängt vom Modell ab. Verlass dich auf die Altersangabe des Herstellers: Es gibt einfache Fahrzeuge für Kinder und schnelle Modelle, die erst ab 14 Jahren empfohlen werden." },
     { q: "Was bedeutet 2,4 GHz bei der Fernsteuerung?", a: "Das ist der Funkbereich, in dem Sender und Empfänger arbeiten. Mehrere Fahrzeuge können damit in der Regel gleichzeitig betrieben werden." },
