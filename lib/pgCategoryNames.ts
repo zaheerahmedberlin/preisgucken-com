@@ -1,6 +1,10 @@
 // Display names of the preisgucken.de categories referenced by `pgLink` in
 // lib/blogCategories.ts. Used for the keyword anchor text in <RelatedOffers>.
 export const PG_CATEGORY_NAMES: Record<string, string> = {
+  "tablets": "Tablets & Zubehör",
+  "handyzubehoer": "Handy- & Tablet-Zubehör",
+  "notebook-desktop-zubehoer": "Notebook & Desktop Zubehör",
+  "smartwatches": "Smartwatches",
   "blusen": "Blusen",
   "kindersitze": "Kindersitze",
   "modellbau-rc": "Modellbau & RC",
