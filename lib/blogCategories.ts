@@ -35,6 +35,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Betten, Sofas, Matratzen und mehr – Kaufberatung für dein Zuhause.",
     pgLink: "schlafen,sitzen,gartenmoebel,vorhaenge,leuchten",
     posts: [
+      { slug: "waermflasche-heizdecke-kaufen-guide", title: "Wärmflasche oder Heizdecke kaufen: Vergleich und Sicherheit", excerpt: "Wärmflasche, Wärmekissen, Heizkissen oder Heizdecke: Unterschiede, Sicherheitstipps und Preisbeispiele.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "heizkissen" },
       { slug: "gartengeraete-kaufen-ratgeber", title: "Gartengeräte kaufen: Akku, Kabel oder Benzin? Heckenschere, Trimmer & Bewässerung", excerpt: "Welches Gartengerät für welche Aufgabe? Antriebsarten, Akku-System, Heckenschere, Trimmer, Gebläse und Bewässerung im Überblick.", date: "4. Oktober 2026", readTime: "9 Min.", pgLink: "gartengeraete" },
       { slug: "boxspringbett-kaufen-ratgeber", title: "7 Fehler beim Boxspringbett-Kauf, die dich Geld kosten", excerpt: "Welche Größe, Härtegrad und Qualität lohnt sich wirklich? Unser Experten-Ratgeber mit Preisvergleich – spare bis zu 40% beim Kauf.", date: "20. Juli 2026", readTime: "8 Min.", featured: true, pgLink: "schlafen" },
       { slug: "sofa-kaufen-ratgeber", title: "Welches Sofa passt zu deinem Wohnzimmer? Der Entscheidungs-Guide", excerpt: "Größe, Form, Stoff – beim Sofakauf gibt es viele Entscheidungen. Wir führen dich Schritt für Schritt zum richtigen Sofa.", date: "17. Juli 2026", readTime: "10 Min.", updated: "4. Oktober 2026", pgLink: "sitzen" },
@@ -229,6 +230,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Schulstart, Kita-Ausstattung und alles rund ums Familienleben im Kaufberatungs-Check.",
     pgLink: "baby-world",
     posts: [
+      { slug: "basteln-mit-kindern-winter-bastelbedarf-guide", title: "Basteln mit Kindern im Winter: Bastelbedarf im Überblick", excerpt: "Welche Sets und Materialien sich eignen, was sie kosten und worauf du bei Altersangabe und Kleinteilen achtest.", date: "15. Dezember 2026", readTime: "6 Min.", pgLink: "basteln-kreativbedarf" },
       { slug: "kindersitz-kaufen-i-size-guide", title: "Kindersitz kaufen: i-Size, Größen und Einbau", excerpt: "Pflicht, UN R129, Sitzarten und Einbau: worauf es beim Kindersitz ankommt.", date: "4. Dezember 2026", readTime: "7 Min.", pgLink: "kindersitze" },
       { slug: "rc-auto-flugzeug-kaufen-guide", title: "RC-Auto, Flugzeug oder Boot richtig wählen", excerpt: "Alter, 2,4 GHz, Akku und Flugregeln: ferngesteuerte Modelle mit Preisbeispielen.", date: "4. Dezember 2026", readTime: "6 Min.", pgLink: "modellbau-rc" },
       { slug: "schulstart-kita-ratgeber", title: "Schulanfang Checkliste 2026: Was dein Kind wirklich braucht", excerpt: "Schulranzen, Stifte, Babytrage & mehr: Die komplette Checkliste für Schulanfang und Kita-Start – mit Preisvergleich, damit du nicht zu viel zahlst.", date: "26. August 2026", readTime: "8 Min.", featured: true, pgLink: "taschen-koffer,buero-schreibwaren,laptops,baby-ausstattung" },
