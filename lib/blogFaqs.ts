@@ -6,6 +6,24 @@
 export type Faq = { q: string; a: string };
 
 export const BLOG_FAQS: Record<string, Faq[]> = {
+  "technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet": [
+    { q: "Welche Technik wird zu Weihnachten 2026 am häufigsten gekauft?", a: "Laut Bitkom-Umfrage vom 10. Dezember 2026 liegen Smartwatches mit 29 Prozent vorn, gefolgt von Kopfhörern und Sprachassistenten mit je 19 Prozent sowie Tablets mit 17 Prozent." },
+    { q: "Wie viele Deutsche kaufen Technik zu Weihnachten?", a: "63 Prozent wollen laut Bitkom Elektronikprodukte zu Weihnachten verschenken oder sich selbst anschaffen." },
+    { q: "Worauf sollte ich beim Verschenken von Technik achten?", a: "Auf das, was zur beschenkten Person und ihren vorhandenen Geräten passt, etwa das Smartphone-System bei Smartwatches und Zubehör." },
+    { q: "Kann ich ein Technik-Geschenk zurückgeben?", a: "Beim Kauf im Online-Handel gilt in der Regel ein gesetzliches Widerrufsrecht von 14 Tagen. Frage vor dem Kauf nach einem Geschenkbeleg und lies die Bedingungen des Shops." },
+  ],
+  "smartwatch-kaufen-apple-watch-fitnesstracker-guide": [
+    { q: "Brauche ich für die Apple Watch ein iPhone?", a: "Ja, die Apple Watch setzt ein iPhone voraus und lässt sich mit einem Android-Smartphone nicht nutzen." },
+    { q: "Was ist der Unterschied zwischen Smartwatch und Fitnesstracker?", a: "Eine Smartwatch bietet Benachrichtigungen, Apps und oft Bezahlfunktionen. Ein Fitnesstracker konzentriert sich auf Aktivitäts- und Gesundheitsdaten, ist meist günstiger und leichter." },
+    { q: "Lohnt sich eine Smartwatch mit Mobilfunk?", a: "Sie ist praktisch, wenn du ohne Handy telefonieren willst, kostet aber Aufpreis und meist einen zusätzlichen Tarif." },
+    { q: "Ersetzen die Gesundheitsfunktionen einen Arztbesuch?", a: "Nein. Messwerte können vom tatsächlichen Wert abweichen und ersetzen keine ärztliche Untersuchung." },
+  ],
+  "heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide": [
+    { q: "Welcher Heimtrainer eignet sich bei wenig Platz?", a: "Mini-Pedaltrainer und klappbare Bikes lassen sich platzsparend verstauen. Miss die Stellfläche und plane Freiraum zum Aufsteigen ein." },
+    { q: "Was ist der Unterschied zwischen Fitnessbike und Liegeergometer?", a: "Beim Fitnessbike sitzt du aufrecht wie auf einem Fahrrad, beim Liegeergometer mit Rückenlehne in bequemerer Haltung." },
+    { q: "Worauf achte ich beim Nutzergewicht?", a: "Prüfe die Herstellerangabe zum maximalen Nutzergewicht. Sie begrenzt, wer das Gerät sicher nutzen darf." },
+    { q: "Ist die Pulsmessung am Handgriff genau?", a: "Sensoren am Handgriff liefern meist nur Näherungswerte. Genauer sind Brustgurte oder Uhren." },
+  ],
   "laptop-kaufen-prozessor-ram-akku-guide": [
     { q: "Wie viel Arbeitsspeicher braucht ein Laptop?", a: "Als Faustregel sind 8 GB knapp bemessen und 16 GB für die nächsten Jahre komfortabel. Bei dünnen Geräten ist der Speicher oft fest verbaut, kaufe ihn dann gleich großzügig." },
     { q: "Worauf sollte ich beim Laptop-Preisvergleich achten?", a: "Vergleiche die genaue Modell- oder Artikelnummer, Arbeitsspeicher, SSD, Tastaturlayout und Zustand. Gleich benannte Modelle gibt es in vielen Ausstattungen." },
