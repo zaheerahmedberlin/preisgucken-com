@@ -89,6 +89,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "TVs, Smartphones, Staubsauger und Kamerazubehör im Kaufberatungs-Check.",
     pgLink: "elektronik",
     posts: [
+      { slug: "smartwatch-kaufen-apple-watch-fitnesstracker-guide", title: "Smartwatch kaufen: Apple Watch oder Tracker?", excerpt: "Smartwatch, Fitnesstracker oder Smart Ring: Kompatibilität, Akku, Abos und Preisbeispiele.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "smartwatches" },
       { slug: "tablet-kaufen-ipad-android-surface-guide", title: "Tablet kaufen: iPad, Android oder Surface?", excerpt: "System, Speicher, WLAN oder Mobilfunk und Zubehör, plus Warnsignale bei auffällig günstigen Tablets.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "tablets" },
       { slug: "iphone-zubehoer-kaufen-magsafe-ladegeraet-schutzglas", title: "iPhone-Zubehör kaufen: MagSafe, Schutzglas, Ladegerät", excerpt: "Passform, MagSafe, Schutzglas und USB-C-Netzteile verständlich erklärt, mit Preisbeispielen.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "handyzubehoer,handyhuellen" },
       { slug: "macbook-kaufen-air-pro-neo-guide", title: "MacBook kaufen: Air, Pro oder Neo?", excerpt: "Linien, Konfiguration und Preise im Vergleich, dazu Zubehör und Tipps zum Gebrauchtkauf.", date: "15. Dezember 2026", readTime: "8 Min.", pgLink: "laptops" },
@@ -261,6 +262,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Muttertag, Ostern, Weihnachten und mehr – Geschenkideen nach Budget für jeden Anlass.",
     pgLink: "",
     posts: [
+      { slug: "technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet", title: "Technik-Geschenke zu Weihnachten 2026: Was gefragt ist", excerpt: "Bitkom-Zahlen zu Smartwatch, Kopfhörer und Tablet, Preisbeispiele nach Budget und Last-minute-Tipps.", date: "15. Dezember 2026", readTime: "6 Min.", pgLink: "smartwatches,kopfhoerer-lautsprecher,tablets" },
       { slug: "muttertag-geschenkideen", title: "Muttertag-Geschenke: Ideen nach Budget", excerpt: "Schmuck, Kosmetik oder Schokolade? Geschenkideen für den Muttertag nach Budget – mit Preisvergleich.", date: "1. September 2026", readTime: "6 Min.", featured: true, pgLink: "schmuck,kosmetik-beauty,suesswaren" },
       { slug: "ostern-geschenkideen-osternest", title: "Osternest füllen: Geschenkideen für jeden", excerpt: "Schokolade, kleines Spielzeug oder beides? So füllst du das Osternest richtig – mit Preisvergleich.", date: "1. September 2026", readTime: "6 Min.", featured: true, pgLink: "suesswaren,spielzeug" },
       { slug: "weihnachtsgeschenke-ideen-guide", title: "Weihnachtsgeschenke: Ideen nach Budget", excerpt: "Schmuck, Kopfhörer oder Naschereien? Geschenkideen für Weihnachten nach Budget und Empfänger – mit Preisvergleich.", date: "1. September 2026", readTime: "9 Min.", updated: "4. Dezember 2026", featured: true, pgLink: "schmuck,kopfhoerer-lautsprecher,suesswaren" },
@@ -273,6 +275,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Fußballschuhe, Trikots und mehr – Kaufberatung für Sport und Bewegung.",
     pgLink: "sportschuhe",
     posts: [
+      { slug: "heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide", title: "Heimtrainer kaufen: Bike, Ergometer, Rudergerät", excerpt: "Typen, Kaufkriterien und Preisbeispiele für den Trainingsstart zu Hause.", date: "15. Dezember 2026", readTime: "8 Min.", pgLink: "heimtrainer" },
       { slug: "fussballschuhe-kaufen-bodenbelag-guide", title: "Fußballschuhe kaufen: FG, SG oder AG? Der Bodenbelag-Guide", excerpt: "Fester Rasen, Kunstrasen oder weicher Boden – welches Stollenmuster wirklich passt und worauf du beim Kauf achten solltest, mit Preisvergleich.", date: "9. September 2026", readTime: "7 Min.", featured: true, pgLink: "sportschuhe" },
       { slug: "walking-pad-kaufen-under-desk-treadmill", title: "Walking Pad kaufen: Der Under-Desk-Treadmill-Guide", excerpt: "Gehen statt sitzen im Homeoffice: Wie du das richtige Walking Pad für unter den Schreibtisch findest – Lautstärke, Geschwindigkeit und Platzbedarf im Vergleich.", date: "19. September 2026", readTime: "11 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "laufbaender" },
     ],

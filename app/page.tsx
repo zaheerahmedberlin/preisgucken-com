@@ -1,23 +1,23 @@
 const latestPosts = [
   {
-    slug: "/blog/laptop-kaufen-prozessor-ram-akku-guide/",
-    title: "Laptop kaufen: Worauf es wirklich ankommt",
-    excerpt: "Prozessor, RAM, SSD, Display und Akku mit aktuellen Preisbeispielen.",
+    slug: "/blog/technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet/",
+    title: "Technik-Geschenke zu Weihnachten 2026: Was gefragt ist",
+    excerpt: "Bitkom-Zahlen, Preisbeispiele nach Budget und Last-minute-Tipps.",
+    category: "Anlässe & Geschenke",
+    date: "15. Dezember 2026",
+  },
+  {
+    slug: "/blog/smartwatch-kaufen-apple-watch-fitnesstracker-guide/",
+    title: "Smartwatch kaufen: Apple Watch oder Tracker?",
+    excerpt: "Kompatibilität, Akku, Abos und Preisbeispiele im Überblick.",
     category: "Elektronik & Technik",
     date: "15. Dezember 2026",
   },
   {
-    slug: "/blog/macbook-kaufen-air-pro-neo-guide/",
-    title: "MacBook kaufen: Air, Pro oder Neo?",
-    excerpt: "Linien, Konfiguration und Preise im Vergleich.",
-    category: "Elektronik & Technik",
-    date: "15. Dezember 2026",
-  },
-  {
-    slug: "/blog/tablet-kaufen-ipad-android-surface-guide/",
-    title: "Tablet kaufen: iPad, Android oder Surface?",
-    excerpt: "System, Speicher, Mobilfunk und Zubehör, plus Warnsignale bei Billigangeboten.",
-    category: "Elektronik & Technik",
+    slug: "/blog/heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide/",
+    title: "Heimtrainer kaufen: Bike, Ergometer, Rudergerät",
+    excerpt: "Typen, Kaufkriterien und Preisbeispiele für den Trainingsstart.",
+    category: "Sport & Fitness",
     date: "15. Dezember 2026",
   },
 ];
