@@ -1,23 +1,23 @@
 const latestPosts = [
   {
+    slug: "/blog/smartes-heizkoerperthermostat-kaufen-funk-adapter-guide/",
+    title: "Smartes Heizkörperthermostat kaufen: Funkstandard, Adapter und Preise",
+    excerpt: "Funkstandard, Ventil-Adapter und Preis pro Thermostat: worauf es beim smarten Heizkörperthermostat ankommt.",
+    category: "Elektronik & Technik",
+    date: "21. Dezember 2026",
+  },
+  {
+    slug: "/blog/powerbank-kaufen-kapazitaet-flugzeug-guide/",
+    title: "Powerbank kaufen: Kapazität, Ladeleistung und Mitnahme im Flugzeug",
+    excerpt: "mAh in Wh umrechnen, Flugregeln und Preis pro Kapazität: worauf es bei der Powerbank ankommt.",
+    category: "Elektronik & Technik",
+    date: "21. Dezember 2026",
+  },
+  {
     slug: "/blog/luftentfeuchter-kaufen-typen-groesse-guide/",
     title: "Luftentfeuchter kaufen: Typen, Größe und Preise im Überblick",
     excerpt: "Granulat, Kondensation oder Adsorption: welcher Luftentfeuchter zu welchem Raum passt, mit Preisbeispielen.",
     category: "Möbel & Wohnen",
-    date: "21. Dezember 2026",
-  },
-  {
-    slug: "/blog/wasserkocher-kaufen-material-fuellmenge-guide/",
-    title: "Wasserkocher kaufen: Material, Füllmenge und Kalkschutz",
-    excerpt: "Edelstahl, Glas oder Kunststoff, Füllmenge und Entkalken: worauf es beim Wasserkocher ankommt.",
-    category: "Küche & Haushalt",
-    date: "21. Dezember 2026",
-  },
-  {
-    slug: "/blog/valentinstag-geschenke-ideen-2027/",
-    title: "Valentinstag-Geschenke 2027: Ideen nach Budget",
-    excerpt: "Schmuck, Parfüm, Süßes oder Persönliches: Geschenkideen zum Valentinstag am 14. Februar 2027, nach Budget.",
-    category: "Anlässe & Geschenke",
     date: "21. Dezember 2026",
   },
 ];

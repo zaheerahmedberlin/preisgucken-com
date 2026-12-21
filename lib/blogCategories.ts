@@ -75,6 +75,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Vom Alltagslook bis zum großen Anlass – Kleidung richtig auswählen.",
     pgLink: "damenmode",
     posts: [
+      { slug: "winterhandschuhe-kaufen-kaelteschutz-en-511-guide", title: "Winterhandschuhe kaufen: Kälteschutz, EN 511 und Größen", excerpt: "Was EN 511 bedeutet, wie du Größe und Einsatz wählst und was Winterhandschuhe im Vergleich kosten.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "arbeitskleidung-arbeitsschutz,fahrradbekleidung" },
       { slug: "blusen-kaufen-schnitt-material-guide", title: "Blusen kaufen: Schnitt, Stoff und Anlass", excerpt: "Hemdbluse, Longbluse oder Blusen-Shirt: Schnitt, Stoff, Größe und festliche Kombinationen.", date: "4. Dezember 2026", readTime: "6 Min.", pgLink: "blusen" },
       { slug: "damenhosen-kaufen-passform-laenge-guide", title: "Damenhosen kaufen: Passform, Länge und Stoff", excerpt: "Slim, Straight, Wide oder Comfort Fit: So findest du Schnitt, Länge und Stoff, die zu dir und zum Anlass passen.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "damenhosen" },
       { slug: "damenpullover-kaufen-material-pflege-guide", title: "Damenpullover kaufen: Material, Passform und Pflege", excerpt: "Merino, Kaschmir oder Mischgewebe: So wählst du den passenden Pullover und pflegst Strick richtig.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "damenpullover" },
@@ -92,6 +93,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "TVs, Smartphones, Staubsauger und Kamerazubehör im Kaufberatungs-Check.",
     pgLink: "elektronik",
     posts: [
+      { slug: "powerbank-kaufen-kapazitaet-flugzeug-guide", title: "Powerbank kaufen: Kapazität, Ladeleistung und Mitnahme im Flugzeug", excerpt: "mAh in Wh umrechnen, Flugregeln und Preis pro Kapazität: worauf es bei der Powerbank ankommt.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "handyzubehoer" },
+      { slug: "smartes-heizkoerperthermostat-kaufen-funk-adapter-guide", title: "Smartes Heizkörperthermostat kaufen: Funkstandard, Adapter und Preise", excerpt: "Funkstandard, Ventil-Adapter und Preis pro Thermostat: worauf es beim smarten Heizkörperthermostat ankommt.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "smart-home-steuerungstechnik" },
       { slug: "smartwatch-kaufen-apple-watch-fitnesstracker-guide", title: "Smartwatch kaufen: Apple Watch oder Tracker?", excerpt: "Smartwatch, Fitnesstracker oder Smart Ring: Kompatibilität, Akku, Abos und Preisbeispiele.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "smartwatches" },
       { slug: "tablet-kaufen-ipad-android-surface-guide", title: "Tablet kaufen: iPad, Android oder Surface?", excerpt: "System, Speicher, WLAN oder Mobilfunk und Zubehör, plus Warnsignale bei auffällig günstigen Tablets.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "tablets" },
       { slug: "iphone-zubehoer-kaufen-magsafe-ladegeraet-schutzglas", title: "iPhone-Zubehör kaufen: MagSafe, Schutzglas, Ladegerät", excerpt: "Passform, MagSafe, Schutzglas und USB-C-Netzteile verständlich erklärt, mit Preisbeispielen.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "handyzubehoer,handyhuellen" },
@@ -186,6 +189,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Make-up, Hautpflege und natürliche Kosmetik im Kaufberatungs-Check.",
     pgLink: "kosmetik-beauty",
     posts: [
+      { slug: "elektrische-zahnbuerste-kaufen-schall-oszillierend-guide", title: "Elektrische Zahnbürste kaufen: Technik, Andruckkontrolle und Preise", excerpt: "Oszillierend-rotierend oder Schall, Andruckkontrolle und Folgekosten: worauf es bei der elektrischen Zahnbürste ankommt.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "koerperpflege" },
       { slug: "koerperpflege-kaufen-hauttyp-guide", title: "Körperpflege kaufen: Duschgel, Lotion und Öl nach Hauttyp", excerpt: "Hauttyp erkennen, Produktarten vergleichen, Inhaltsstoffe lesen und Preise pro 100 ml im Blick behalten.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "koerperpflege" },
       { slug: "make-up-grundausstattung-guide", title: "Make-up Grundausstattung: Teint, Augen und Lippen", excerpt: "Welche Basisprodukte du brauchst, wie du Farbton und Textur findest und worauf du bei Hygiene und Haltbarkeit achtest.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "make-up-gesicht" },
       { slug: "haarpflege-kaufen-haartyp-guide", title: "Haarpflege kaufen: Shampoo, Kur und Co. nach Haartyp", excerpt: "Haartyp bestimmen, Produktarten verstehen, Inhaltsstoffe lesen und Preise pro 100 ml vergleichen.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "haarpflege" },
