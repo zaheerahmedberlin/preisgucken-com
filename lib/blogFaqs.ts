@@ -6,6 +6,36 @@
 export type Faq = { q: string; a: string };
 
 export const BLOG_FAQS: Record<string, Faq[]> = {
+  "heizkoerper-kaufen-typ-22-33-anschluss-guide": [
+    { q: "Was ist der Unterschied zwischen Typ 22 und Typ 33?", a: "Der Typ 22 hat zwei Heizplatten und zwei Konvektorbleche, der Typ 33 drei Platten und drei Bleche. Bei gleicher Höhe und Länge liefert der Typ 33 mehr Leistung, ist aber tiefer und schwerer." },
+    { q: "Worauf muss ich beim Anschluss achten?", a: "Auf die Lage der vorhandenen Rohre: seitlich (Kompaktheizkörper), unten links oder rechts (Ventilheizkörper), unten mittig (Mittelanschluss) oder passend zum DIN-Maß (Austauschheizkörper). Miss den Abstand der Anschlüsse vor dem Kauf." },
+    { q: "Brauche ich für eine Wärmepumpe größere Heizkörper?", a: "Häufig ja: Je größer die Heizfläche, desto niedrigere Vorlauftemperaturen sind möglich. Welche Heizkörper nötig sind, zeigt eine raumweise Heizlastberechnung durch einen Fachbetrieb." },
+    { q: "Kann ich einen Heizkörper selbst austauschen?", a: "Das Wechseln gehört in die Hände eines Fachbetriebs, weil dabei das Heizsystem geöffnet und wieder befüllt wird. Beim Kauf hilft dir diese Anleitung, die richtigen Maße und den passenden Anschluss zu bestimmen." },
+  ],
+  "akkuschrauber-kaufen-12v-18v-drehmoment-guide": [
+    { q: "Reicht ein 12-V-Akkuschrauber?", a: "Für Möbelmontage und leichte Arbeiten oft ja. 12-V-Geräte sind kompakt und leicht. Wer mehr Kraft braucht oder mehrere Akkugeräte plant, wählt eher 18 V." },
+    { q: "Wie viel Drehmoment brauche ich?", a: "Ratgeber nennen sehr unterschiedliche Werte, von wenigen Nm für Möbelmontage bis 40 bis 60 Nm für anspruchsvollere Heimwerker-Arbeiten. Wichtiger als der Höchstwert ist eine Drehmomentvorwahl mit mehreren Stufen." },
+    { q: "Lohnt sich ein bürstenloser Motor?", a: "Laut Ratgebern bietet er gerade bei niedrigen Drehzahlen mehr Drehmoment. Wenn das Budget reicht, ist er sinnvoll, sonst ist der Verzicht in der Regel kein Problem." },
+    { q: "Was bedeutet „Solo“ oder „ohne Akku“?", a: "Solo-Geräte werden ohne Akku und Ladegerät verkauft. Das ist günstig, wenn du bereits Akkus desselben Systems besitzt, sonst musst du beides dazukaufen." },
+  ],
+  "kaffeevollautomat-kaufen-worauf-achten-guide": [
+    { q: "Brauche ich ein Milchsystem?", a: "Nur wenn du regelmäßig Milchgetränke per Knopfdruck willst. Wer vor allem Kaffee und Espresso trinkt, spart sich damit Preis und Pflegeaufwand." },
+    { q: "Wie oft muss ich einen Kaffeevollautomaten entkalken?", a: "Das hängt von Gerät und Wasserhärte ab. Folge dem Entkalkungsprogramm des Geräts und dem vom Hersteller empfohlenen Entkalker." },
+    { q: "Worauf achtet Stiftung Warentest bei Kaffeevollautomaten?", a: "Auf Kaffeequalität, Handhabung und Sicherheit und prüft die Geräte auf Schadstoffe. Bei Geräten mit Milchsystem wird auch der Milchschaum bewertet." },
+    { q: "Welche Folgekosten entstehen?", a: "Vor allem für Entkalker, Reinigungsmittel, gegebenenfalls Wasserfilter und Ersatzteile wie Milchschläuche. Sie sind im Vergleich zum Gerät gering, summieren sich aber über die Jahre." },
+  ],
+  "kurzhanteln-kaufen-gewicht-material-guide": [
+    { q: "Welches Gewicht ist für Anfänger sinnvoll?", a: "Viele Ratgeber nennen etwa 2 bis 4 Kilogramm pro Hantel, je nach Übung. Beginne eher leichter und achte auf saubere Technik." },
+    { q: "Feste oder verstellbare Kurzhanteln?", a: "Feste Paare sind einfach und stabil, verstellbare Sets sparen Platz und erlauben Steigerung, brauchen aber sichere Verschlüsse und etwas Zeit zum Umbauen." },
+    { q: "Welches Material ist besser, Gusseisen oder Vinyl?", a: "Gusseisen mit Gummi- oder Vinylüberzug ist robust und schont den Boden. Neopren oder Vinyl liegen angenehm in der Hand und sind bei leichten Gewichten üblich." },
+    { q: "Wie vergleiche ich Hantelsets fair?", a: "Teile den Preis durch das Gesamtgewicht und vergleiche den Preis pro Kilogramm. So siehst du, welches Set wirklich günstig ist." },
+  ],
+  "valentinstag-geschenke-ideen-2027": [
+    { q: "Wann ist Valentinstag 2027?", a: "Am Sonntag, dem 14. Februar 2027." },
+    { q: "Bis wann sollte ich personalisierte Geschenke bestellen?", a: "So früh wie möglich, am besten Wochen vorher. Die genaue Lieferzeit steht beim jeweiligen Shop, Gravuren und Anfertigungen brauchen oft länger." },
+    { q: "Kann ich personalisierte Geschenke zurückgeben?", a: "Bei individuell angefertigten Waren ist das Widerrufsrecht üblicherweise eingeschränkt. Lies die Angaben des Shops zur Rückgabe vor dem Kauf." },
+    { q: "Wie finde ich ein Geschenk in meinem Budget?", a: "Lege vorher ein Preislimit fest und vergleiche Preis, Lieferzeit und Versandkosten zusammen. Auf Preisgucken siehst du dazu Preise aus mehreren Shops." },
+  ],
   "basteln-mit-kindern-winter-bastelbedarf-guide": [
     { q: "Welches Grundmaterial brauche ich zum Basteln mit Kindern?", a: "Kinderschere, Kleber, Stifte oder Farben, Papier oder Karton und eine abwischbare Unterlage genügen für die meisten Ideen." },
     { q: "Worauf achte ich bei der Altersangabe von Bastelsets?", a: "Hinweise, die mit „Achtung“ beginnen, etwa „Nicht für Kinder unter 36 Monaten verwenden“, zeigen laut Verbraucherzentrale, dass das Produkt für Kinder unter drei Jahren nicht geeignet ist." },

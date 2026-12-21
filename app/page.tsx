@@ -1,24 +1,24 @@
 const latestPosts = [
   {
-    slug: "/blog/waermflasche-heizdecke-kaufen-guide/",
-    title: "Wärmflasche oder Heizdecke: Vergleich und Sicherheit",
-    excerpt: "Welche Wärmequelle passt, wie du sie sicher nutzt und was sie kostet.",
-    category: "Möbel & Wohnen",
-    date: "15. Dezember 2026",
-  },
-  {
-    slug: "/blog/basteln-mit-kindern-winter-bastelbedarf-guide/",
-    title: "Basteln mit Kindern im Winter: Bastelbedarf im Überblick",
-    excerpt: "Sets, Materialien, Preise und Sicherheit für den Bastelnachmittag.",
-    category: "Familie & Kinder",
-    date: "15. Dezember 2026",
-  },
-  {
-    slug: "/blog/technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet/",
-    title: "Technik-Geschenke zu Weihnachten 2026: Was gefragt ist",
-    excerpt: "Bitkom-Zahlen, Preisbeispiele nach Budget und Last-minute-Tipps.",
+    slug: "/blog/valentinstag-geschenke-ideen-2027/",
+    title: "Valentinstag-Geschenke 2027: Ideen nach Budget",
+    excerpt: "Schmuck, Parfüm, Süßes oder Persönliches: Geschenkideen zum Valentinstag am 14. Februar 2027, nach Budget.",
     category: "Anlässe & Geschenke",
-    date: "15. Dezember 2026",
+    date: "21. Dezember 2026",
+  },
+  {
+    slug: "/blog/heizkoerper-kaufen-typ-22-33-anschluss-guide/",
+    title: "Heizkörper kaufen: Typ 22 oder 33, Maße und Anschluss",
+    excerpt: "Typ 22 oder 33, Bauhöhe, Anschluss und Wärmepumpe: worauf es beim Heizkörper-Kauf ankommt, mit Preisbeispielen.",
+    category: "Möbel & Wohnen",
+    date: "21. Dezember 2026",
+  },
+  {
+    slug: "/blog/kaffeevollautomat-kaufen-worauf-achten-guide/",
+    title: "Kaffeevollautomat kaufen: Worauf es wirklich ankommt",
+    excerpt: "Mahlwerk, Brühgruppe, Milchsystem und Pflege: worauf es beim Kaffeevollautomaten ankommt, mit Preisbeispielen.",
+    category: "Küche & Haushalt",
+    date: "21. Dezember 2026",
   },
 ];
 

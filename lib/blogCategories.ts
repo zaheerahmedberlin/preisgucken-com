@@ -35,6 +35,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Betten, Sofas, Matratzen und mehr – Kaufberatung für dein Zuhause.",
     pgLink: "schlafen,sitzen,gartenmoebel,vorhaenge,leuchten",
     posts: [
+      { slug: "heizkoerper-kaufen-typ-22-33-anschluss-guide", title: "Heizkörper kaufen: Typ 22 oder 33, Maße und Anschluss", excerpt: "Typ 22 oder 33, Bauhöhe, Anschluss und Wärmepumpe: worauf es beim Heizkörper-Kauf ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "heizkoerper" },
       { slug: "waermflasche-heizdecke-kaufen-guide", title: "Wärmflasche oder Heizdecke kaufen: Vergleich und Sicherheit", excerpt: "Wärmflasche, Wärmekissen, Heizkissen oder Heizdecke: Unterschiede, Sicherheitstipps und Preisbeispiele.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "heizkissen" },
       { slug: "gartengeraete-kaufen-ratgeber", title: "Gartengeräte kaufen: Akku, Kabel oder Benzin? Heckenschere, Trimmer & Bewässerung", excerpt: "Welches Gartengerät für welche Aufgabe? Antriebsarten, Akku-System, Heckenschere, Trimmer, Gebläse und Bewässerung im Überblick.", date: "4. Oktober 2026", readTime: "9 Min.", pgLink: "gartengeraete" },
       { slug: "boxspringbett-kaufen-ratgeber", title: "7 Fehler beim Boxspringbett-Kauf, die dich Geld kosten", excerpt: "Welche Größe, Härtegrad und Qualität lohnt sich wirklich? Unser Experten-Ratgeber mit Preisvergleich – spare bis zu 40% beim Kauf.", date: "20. Juli 2026", readTime: "8 Min.", featured: true, pgLink: "schlafen" },
@@ -169,6 +170,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Handwerkzeug, Elektrowerkzeug und Arbeitsschutz im Kaufberatungs-Check.",
     pgLink: "werkzeug-heimwerken",
     posts: [
+      { slug: "akkuschrauber-kaufen-12v-18v-drehmoment-guide", title: "Akkuschrauber kaufen: 12 V oder 18 V, Drehmoment und Akku", excerpt: "12 V oder 18 V, wie viel Drehmoment du brauchst und warum das Akkusystem zählt: Kaufhilfe mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "elektrowerkzeug" },
       { slug: "messwerkzeuge-kaufen-ratgeber", title: "Messwerkzeuge kaufen: Welches Werkzeug taugt wofür?", excerpt: "Bandmaß, Wasserwaage, Messschieber, Laser und Spannungsprüfer im Überblick: wofür sie taugen, wie genau sie sein müssen und worauf es beim Kauf ankommt.", date: "4. Oktober 2026", readTime: "9 Min.", pgLink: "messwerkzeuge" },
       { slug: "werkstatt-ausstattung-was-du-wirklich-brauchst", title: "Werkstatt ausstatten: Was du wirklich brauchst (und was nicht)", excerpt: "Womit du deine Werkstatt sinnvoll ausstattest, ohne unnötig Geld auszugeben – mit Contorion als Praxisbeispiel im Preisvergleich.", date: "14. August 2026", readTime: "10 Min.", updated: "4. Oktober 2026", featured: true, pgLink: "werkzeug-heimwerken" },
       { slug: "elektroinstallation-kaufen", title: "Elektroinstallation kaufen: Schalterprogramm, Dosentyp und Sicherheit im Überblick", excerpt: "Unterputz oder Aufputz, Schalterprogramm-Kompatibilität und Schutzkontakt — worauf es wirklich ankommt.", date: "30. August 2026", readTime: "11 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "elektroinstallation" },
@@ -254,6 +256,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Standmixer, Toaster, Fritteusen und mehr – Kaufberatung für elektrische Küchenhelfer.",
     pgLink: "kueche",
     posts: [
+      { slug: "kaffeevollautomat-kaufen-worauf-achten-guide", title: "Kaffeevollautomat kaufen: Worauf es wirklich ankommt", excerpt: "Mahlwerk, Brühgruppe, Milchsystem und Pflege: worauf es beim Kaffeevollautomaten ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "kaffeevollautomaten" },
       { slug: "kuechengeraete-vergleich-kaufratgeber", title: "Küchengeräte im Vergleich: Standmixer, Toaster, Fritteuse & Co. richtig wählen", excerpt: "Toaster oder Sandwichmaker? Standmixer oder Küchenmaschine? Kaffeevollautomat oder Kapselmaschine? Der komplette Küchengeräte-Ratgeber mit Preisvergleich.", date: "19. August 2026", readTime: "8 Min.", featured: true, pgLink: "mikrowellen,toaster,standmixer-puerierstaebe,kuechenmaschinen,fritteusen-heissluftfritteusen,kaffeevollautomaten,kochplatten-kochfelder,eierkocher,kleine-kuechengeraete,wasserkocher,kaffeemaschinen" },
       { slug: "tragbare-espressomaschine-kaufen", title: "Tragbare Espressomaschine kaufen: Der Reise-Guide", excerpt: "Ohne Steckdose, ohne Kompromiss: Wie tragbare Espressomaschinen für Camping, Van Life und Büro funktionieren und worauf du beim Kauf achten solltest – mit Preisvergleich.", date: "19. September 2026", readTime: "9 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "kaffeemaschinen" },
     ],
@@ -264,6 +267,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Muttertag, Ostern, Weihnachten und mehr – Geschenkideen nach Budget für jeden Anlass.",
     pgLink: "",
     posts: [
+      { slug: "valentinstag-geschenke-ideen-2027", title: "Valentinstag-Geschenke 2027: Ideen nach Budget", excerpt: "Schmuck, Parfüm, Süßes oder Persönliches: Geschenkideen zum Valentinstag am 14. Februar 2027, nach Budget.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "schmuck,parfuem,suesswaren" },
       { slug: "technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet", title: "Technik-Geschenke zu Weihnachten 2026: Was gefragt ist", excerpt: "Bitkom-Zahlen zu Smartwatch, Kopfhörer und Tablet, Preisbeispiele nach Budget und Last-minute-Tipps.", date: "15. Dezember 2026", readTime: "6 Min.", pgLink: "smartwatches,kopfhoerer-lautsprecher,tablets" },
       { slug: "muttertag-geschenkideen", title: "Muttertag-Geschenke: Ideen nach Budget", excerpt: "Schmuck, Kosmetik oder Schokolade? Geschenkideen für den Muttertag nach Budget – mit Preisvergleich.", date: "1. September 2026", readTime: "6 Min.", featured: true, pgLink: "schmuck,kosmetik-beauty,suesswaren" },
       { slug: "ostern-geschenkideen-osternest", title: "Osternest füllen: Geschenkideen für jeden", excerpt: "Schokolade, kleines Spielzeug oder beides? So füllst du das Osternest richtig – mit Preisvergleich.", date: "1. September 2026", readTime: "6 Min.", featured: true, pgLink: "suesswaren,spielzeug" },
@@ -277,6 +281,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Fußballschuhe, Trikots und mehr – Kaufberatung für Sport und Bewegung.",
     pgLink: "sportschuhe",
     posts: [
+      { slug: "kurzhanteln-kaufen-gewicht-material-guide", title: "Kurzhanteln kaufen: Gewicht, Material und Sets im Vergleich", excerpt: "Welches Gewicht, welches Material, feste oder verstellbare Hanteln? Kaufhilfe mit Preis pro Kilogramm.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "fitness-krafttraining" },
       { slug: "heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide", title: "Heimtrainer kaufen: Bike, Ergometer, Rudergerät", excerpt: "Typen, Kaufkriterien und Preisbeispiele für den Trainingsstart zu Hause.", date: "15. Dezember 2026", readTime: "8 Min.", pgLink: "heimtrainer" },
       { slug: "fussballschuhe-kaufen-bodenbelag-guide", title: "Fußballschuhe kaufen: FG, SG oder AG? Der Bodenbelag-Guide", excerpt: "Fester Rasen, Kunstrasen oder weicher Boden – welches Stollenmuster wirklich passt und worauf du beim Kauf achten solltest, mit Preisvergleich.", date: "9. September 2026", readTime: "7 Min.", featured: true, pgLink: "sportschuhe" },
       { slug: "walking-pad-kaufen-under-desk-treadmill", title: "Walking Pad kaufen: Der Under-Desk-Treadmill-Guide", excerpt: "Gehen statt sitzen im Homeoffice: Wie du das richtige Walking Pad für unter den Schreibtisch findest – Lautstärke, Geschwindigkeit und Platzbedarf im Vergleich.", date: "19. September 2026", readTime: "11 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "laufbaender" },
