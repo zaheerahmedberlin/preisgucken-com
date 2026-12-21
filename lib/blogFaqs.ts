@@ -6,6 +6,30 @@
 export type Faq = { q: string; a: string };
 
 export const BLOG_FAQS: Record<string, Faq[]> = {
+  "smartes-heizkoerperthermostat-kaufen-funk-adapter-guide": [
+    { q: "Brauche ich für ein smartes Heizkörperthermostat eine Zentrale?", a: "Bei den meisten Modellen ja, weil sie über Thread, Zigbee, DECT ULE oder 868 MHz funken. Das Eve Thermo kommt ohne eigenen Hub aus, braucht aber einen Thread-Border-Router wie den HomePod mini." },
+    { q: "Passt ein smartes Thermostat an jeden Heizkörper?", a: "Viele Modelle nutzen M30×1,5. Bei anderen Ventilen, etwa M28×1,5, Oventrop mit M30×1,0 oder Vaillant, brauchst du einen Adapter. Prüfe das Ventil vor dem Kauf." },
+    { q: "Gibt es Abo-Kosten?", a: "Bei einigen Modellen ja, etwa für Zusatzfunktionen wie Geofencing und Fenster-offen-Erkennung. Lies vor dem Kauf nach, was ohne Abo funktioniert." },
+    { q: "Was kostet ein smartes Heizkörperthermostat?", a: "Einzelgeräte beginnen im Vergleich bei etwa 28 €, in Sets sinkt der Preis pro Thermostat auf etwa 25 bis 27 €. Die Preise ändern sich." },
+  ],
+  "powerbank-kaufen-kapazitaet-flugzeug-guide": [
+    { q: "Wie rechne ich mAh in Wh um?", a: "Mit der Faustformel mAh × 3,7 V ÷ 1.000 = Wh. 10.000 mAh entsprechen etwa 37 Wh, 27.000 mAh etwa 99,9 Wh." },
+    { q: "Darf ich eine Powerbank mit ins Flugzeug nehmen?", a: "Bis 100 Wh in der Regel im Handgepäck ohne Genehmigung, von 100 bis 160 Wh nur mit Zustimmung der Airline, darüber nicht. Powerbanks gehören nie ins Aufgabegepäck. Prüfe die Regeln deiner Airline." },
+    { q: "Wie viel Kapazität brauche ich?", a: "Für den Alltag genügen oft 10.000 bis 20.000 mAh. Für Laptops und lange Reisen mehr, beachte dann die Wh-Grenze fürs Fliegen." },
+    { q: "Wie vergleiche ich Powerbanks fair?", a: "Teile den Preis durch die Kapazität und vergleiche den Preis pro 10.000 mAh. Achte außerdem auf Ladeleistung und Anschlüsse." },
+  ],
+  "elektrische-zahnbuerste-kaufen-schall-oszillierend-guide": [
+    { q: "Oszillierend-rotierend oder Schall: was ist besser?", a: "Die Apotheken Umschau berichtet, die Studienlage sei für oszillierend-rotierende Bürsten stärker, aber insgesamt uneinheitlich. Putztechnik und Dauer sind mindestens genauso wichtig." },
+    { q: "Was bringt die Andruckkontrolle?", a: "Sie warnt per Licht oder Vibration, wenn du zu stark aufdrückst, und schützt so Zahnfleisch und Zahnhälse." },
+    { q: "Wie oft wechsle ich den Bürstenkopf?", a: "Laut dm etwa alle zwei bis drei Monate prüfen und wechseln." },
+    { q: "Was kostet eine elektrische Zahnbürste?", a: "Im Vergleich liegen einfache Modelle bei etwa 15 bis 25 €, Oberklasse-Modelle bei etwa 180 bis 315 €. Die Preise ändern sich." },
+  ],
+  "winterhandschuhe-kaufen-kaelteschutz-en-511-guide": [
+    { q: "Was bedeutet EN 511 bei Handschuhen?", a: "Die Norm EN 511 betrifft Schutzhandschuhe gegen Kälte. Sie bewertet den Schutz vor Konvektions- und Kontaktkälte (Stufen 0 bis 4) und optional die Wasserdurchlässigkeit (0 oder 1)." },
+    { q: "Welche Größe soll ich bei Asien-Größen bestellen?", a: "Orientiere dich an der europäischen Angabe im Titel und an der Größentabelle des Shops. Lass etwas Spielraum, damit der Handschuh nicht drückt." },
+    { q: "Gibt es Winterhandschuhe mit Touchscreen?", a: "Ja, einige Modelle haben Touchscreen-Fingerspitzen, im Vergleich zum Beispiel bei CASE&ME und ROCKBROS." },
+    { q: "Was kosten Winterhandschuhe?", a: "Im Vergleich liegen Kälteschutzhandschuhe für die Arbeit bei etwa 3,40 bis 17 €, Fahrradhandschuhe mit Touchscreen bei etwa 15 bis 20 €. Die Preise ändern sich." },
+  ],
   "luftentfeuchter-kaufen-typen-groesse-guide": [
     { q: "Welcher Luftentfeuchter ist für Wohnräume geeignet?", a: "Für beheizte Wohnräume nennt Hornbach Kondensationstrockner als besonders geeignet. Für kleine Bereiche genügt oft ein Granulat-Entfeuchter ohne Strom." },
     { q: "Brauche ich einen Luftentfeuchter gegen Schimmel?", a: "Zu hohe Luftfeuchtigkeit kann Schimmel begünstigen, ein Entfeuchter beseitigt aber nicht die Ursache. Bei nassen Wänden oder sichtbarem Schimmel sollten Fachleute die Ursache prüfen." },
