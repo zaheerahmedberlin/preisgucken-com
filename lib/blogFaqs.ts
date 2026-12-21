@@ -6,6 +6,30 @@
 export type Faq = { q: string; a: string };
 
 export const BLOG_FAQS: Record<string, Faq[]> = {
+  "luftentfeuchter-kaufen-typen-groesse-guide": [
+    { q: "Welcher Luftentfeuchter ist für Wohnräume geeignet?", a: "Für beheizte Wohnräume nennt Hornbach Kondensationstrockner als besonders geeignet. Für kleine Bereiche genügt oft ein Granulat-Entfeuchter ohne Strom." },
+    { q: "Brauche ich einen Luftentfeuchter gegen Schimmel?", a: "Zu hohe Luftfeuchtigkeit kann Schimmel begünstigen, ein Entfeuchter beseitigt aber nicht die Ursache. Bei nassen Wänden oder sichtbarem Schimmel sollten Fachleute die Ursache prüfen." },
+    { q: "Was kostet ein Luftentfeuchter?", a: "Im Vergleich liegen Granulat-Geräte bei etwa 7 bis 23 €, elektrische Mini-Geräte ab etwa 42 € und Raumgeräte bei etwa 100 bis 170 €. Die Preise ändern sich." },
+    { q: "Soll ich erst lüften?", a: "Ja. Bei leicht erhöhter Feuchte empfiehlt Hornbach zuerst richtiges Lüften und Heizen. Ein Gerät lohnt sich, wenn die Feuchte trotzdem hoch bleibt." },
+  ],
+  "kratzbaum-kaufen-stabilitaet-hoehe-guide": [
+    { q: "Worauf muss ich bei einem Kratzbaum zuerst achten?", a: "Auf die Standfestigkeit: eine breite Grundfläche im Verhältnis zur Höhe und fest eingeschraubte Stämme. Hohe Bäume lassen sich mit Wandhalterung oder Deckenspanner zusätzlich sichern." },
+    { q: "Welche Höhe ist richtig?", a: "Das hängt von Größe und Aktivität deiner Katze ab. Für kleine oder ältere Katzen sind niedrigere Modelle oft leichter zu erreichen, große Rassen brauchen mehr Höhe und stabile Plattformen." },
+    { q: "Was sagt die Stiftung Warentest zu Kratzbäumen?", a: "Sie nennt robuste Sisalstämme, eine katzengerechte Höhe und eine sinnvolle Anordnung der Ebenen als wichtige Kriterien." },
+    { q: "Was kostet ein Kratzbaum?", a: "Im Vergleich liegen kleine Modelle bei etwa 20 bis 30 €, hohe Katzentürme bei etwa 60 bis 75 €. Die Preise ändern sich." },
+  ],
+  "wasserkocher-kaufen-material-fuellmenge-guide": [
+    { q: "Edelstahl oder Glas: was ist besser?", a: "Das hängt vom Alltag ab: Edelstahl wirkt hochwertig, Glas zeigt den Wasserstand, zeigt aber Kalk schneller und braucht mehr Pflege." },
+    { q: "Wie groß sollte ein Wasserkocher sein?", a: "Üblich sind 1,5 bis 1,7 Liter, für ein bis zwei Personen reichen auch Modelle um 1 Liter." },
+    { q: "Lohnt sich eine Temperaturwahl?", a: "Wenn du Tee oder Kaffee oft mit weniger als kochendem Wasser aufgießt, ja. Stiftung Warentest nennt Modelle mit Temperaturwahl im Schnitt etwa doppelt so teuer, im aktuellen Sortiment ist der Aufpreis teils deutlich geringer." },
+    { q: "Wie entkalke ich meinen Wasserkocher?", a: "Halte dich an die Anleitung des Herstellers. Ein Kalkfilter im Ausguss verringert, wie oft du entkalken musst." },
+  ],
+  "hundebett-kaufen-groesse-material-guide": [
+    { q: "Wie messe ich meinen Hund für das Bett?", a: "Miss im ausgestreckten Zustand von der Nase bis zum Schwanzansatz und rechne einen Zuschlag dazu. Die Quellen nennen zwischen etwa 10 und 30 cm, je nach Hund." },
+    { q: "Welches Material ist am besten?", a: "Das hängt vom Alltag ab. Wichtig sind ein waschbarer, abnehmbarer Bezug und eine rutschfeste Unterseite. Kunstleder oder Nylon sind leicht abzuwischen." },
+    { q: "Brauche ich ein orthopädisches Hundebett?", a: "Das hängt von Alter und Gesundheit deines Hundes ab. Aussagen zur Entlastung stammen meist von Herstellern, bei Gelenkproblemen sprich mit deiner Tierarztpraxis." },
+    { q: "Was kostet ein Hundebett?", a: "Im Vergleich liegen einfache Modelle bei etwa 11 bis 19 €, waschbare Betten mit rutschfester Unterseite bei etwa 24 bis 34 €, Hundesofas ab etwa 58 €. Die Preise ändern sich." },
+  ],
   "heizkoerper-kaufen-typ-22-33-anschluss-guide": [
     { q: "Was ist der Unterschied zwischen Typ 22 und Typ 33?", a: "Der Typ 22 hat zwei Heizplatten und zwei Konvektorbleche, der Typ 33 drei Platten und drei Bleche. Bei gleicher Höhe und Länge liefert der Typ 33 mehr Leistung, ist aber tiefer und schwerer." },
     { q: "Worauf muss ich beim Anschluss achten?", a: "Auf die Lage der vorhandenen Rohre: seitlich (Kompaktheizkörper), unten links oder rechts (Ventilheizkörper), unten mittig (Mittelanschluss) oder passend zum DIN-Maß (Austauschheizkörper). Miss den Abstand der Anschlüsse vor dem Kauf." },

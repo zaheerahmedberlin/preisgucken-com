@@ -35,6 +35,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Betten, Sofas, Matratzen und mehr – Kaufberatung für dein Zuhause.",
     pgLink: "schlafen,sitzen,gartenmoebel,vorhaenge,leuchten",
     posts: [
+      { slug: "luftentfeuchter-kaufen-typen-groesse-guide", title: "Luftentfeuchter kaufen: Typen, Größe und Preise im Überblick", excerpt: "Granulat, Kondensation oder Adsorption: welcher Luftentfeuchter zu welchem Raum passt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "klima" },
       { slug: "heizkoerper-kaufen-typ-22-33-anschluss-guide", title: "Heizkörper kaufen: Typ 22 oder 33, Maße und Anschluss", excerpt: "Typ 22 oder 33, Bauhöhe, Anschluss und Wärmepumpe: worauf es beim Heizkörper-Kauf ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "heizkoerper" },
       { slug: "waermflasche-heizdecke-kaufen-guide", title: "Wärmflasche oder Heizdecke kaufen: Vergleich und Sicherheit", excerpt: "Wärmflasche, Wärmekissen, Heizkissen oder Heizdecke: Unterschiede, Sicherheitstipps und Preisbeispiele.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "heizkissen" },
       { slug: "gartengeraete-kaufen-ratgeber", title: "Gartengeräte kaufen: Akku, Kabel oder Benzin? Heckenschere, Trimmer & Bewässerung", excerpt: "Welches Gartengerät für welche Aufgabe? Antriebsarten, Akku-System, Heckenschere, Trimmer, Gebläse und Bewässerung im Überblick.", date: "4. Oktober 2026", readTime: "9 Min.", pgLink: "gartengeraete" },
@@ -199,6 +200,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Futter, Zubehör und Ausstattung für Hund und Katze im Kaufberatungs-Check.",
     pgLink: "tierbedarf",
     posts: [
+      { slug: "hundebett-kaufen-groesse-material-guide", title: "Hundebett kaufen: Größe messen, Material und Preise", excerpt: "Größe messen, Material und waschbare Bezüge: worauf es beim Hundebett ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "hunde" },
+      { slug: "kratzbaum-kaufen-stabilitaet-hoehe-guide", title: "Kratzbaum kaufen: Stabilität, Höhe und Material im Vergleich", excerpt: "Standfläche, Sisalstämme, Höhe und Preis: worauf es beim Kratzbaum ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "katzen" },
       { slug: "haustierbedarf-online-kaufen", title: "Hunde- und Katzenbedarf online kaufen: Der Praxis-Guide", excerpt: "Futterqualität erkennen, die richtige Größe bei Betten und Geschirren finden und worauf du bei Zubehör achten solltest.", date: "18. August 2026", readTime: "8 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "tierbedarf" },
     ],
   },
@@ -256,6 +259,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Standmixer, Toaster, Fritteusen und mehr – Kaufberatung für elektrische Küchenhelfer.",
     pgLink: "kueche",
     posts: [
+      { slug: "wasserkocher-kaufen-material-fuellmenge-guide", title: "Wasserkocher kaufen: Material, Füllmenge und Kalkschutz", excerpt: "Edelstahl, Glas oder Kunststoff, Füllmenge und Entkalken: worauf es beim Wasserkocher ankommt.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "wasserkocher" },
       { slug: "kaffeevollautomat-kaufen-worauf-achten-guide", title: "Kaffeevollautomat kaufen: Worauf es wirklich ankommt", excerpt: "Mahlwerk, Brühgruppe, Milchsystem und Pflege: worauf es beim Kaffeevollautomaten ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "kaffeevollautomaten" },
       { slug: "kuechengeraete-vergleich-kaufratgeber", title: "Küchengeräte im Vergleich: Standmixer, Toaster, Fritteuse & Co. richtig wählen", excerpt: "Toaster oder Sandwichmaker? Standmixer oder Küchenmaschine? Kaffeevollautomat oder Kapselmaschine? Der komplette Küchengeräte-Ratgeber mit Preisvergleich.", date: "19. August 2026", readTime: "8 Min.", featured: true, pgLink: "mikrowellen,toaster,standmixer-puerierstaebe,kuechenmaschinen,fritteusen-heissluftfritteusen,kaffeevollautomaten,kochplatten-kochfelder,eierkocher,kleine-kuechengeraete,wasserkocher,kaffeemaschinen" },
       { slug: "tragbare-espressomaschine-kaufen", title: "Tragbare Espressomaschine kaufen: Der Reise-Guide", excerpt: "Ohne Steckdose, ohne Kompromiss: Wie tragbare Espressomaschinen für Camping, Van Life und Büro funktionieren und worauf du beim Kauf achten solltest – mit Preisvergleich.", date: "19. September 2026", readTime: "9 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "kaffeemaschinen" },
