@@ -1,23 +1,23 @@
 const latestPosts = [
   {
-    slug: "/blog/valentinstag-geschenke-ideen-2027/",
-    title: "Valentinstag-Geschenke 2027: Ideen nach Budget",
-    excerpt: "Schmuck, Parfüm, Süßes oder Persönliches: Geschenkideen zum Valentinstag am 14. Februar 2027, nach Budget.",
-    category: "Anlässe & Geschenke",
-    date: "21. Dezember 2026",
-  },
-  {
-    slug: "/blog/heizkoerper-kaufen-typ-22-33-anschluss-guide/",
-    title: "Heizkörper kaufen: Typ 22 oder 33, Maße und Anschluss",
-    excerpt: "Typ 22 oder 33, Bauhöhe, Anschluss und Wärmepumpe: worauf es beim Heizkörper-Kauf ankommt, mit Preisbeispielen.",
+    slug: "/blog/luftentfeuchter-kaufen-typen-groesse-guide/",
+    title: "Luftentfeuchter kaufen: Typen, Größe und Preise im Überblick",
+    excerpt: "Granulat, Kondensation oder Adsorption: welcher Luftentfeuchter zu welchem Raum passt, mit Preisbeispielen.",
     category: "Möbel & Wohnen",
     date: "21. Dezember 2026",
   },
   {
-    slug: "/blog/kaffeevollautomat-kaufen-worauf-achten-guide/",
-    title: "Kaffeevollautomat kaufen: Worauf es wirklich ankommt",
-    excerpt: "Mahlwerk, Brühgruppe, Milchsystem und Pflege: worauf es beim Kaffeevollautomaten ankommt, mit Preisbeispielen.",
+    slug: "/blog/wasserkocher-kaufen-material-fuellmenge-guide/",
+    title: "Wasserkocher kaufen: Material, Füllmenge und Kalkschutz",
+    excerpt: "Edelstahl, Glas oder Kunststoff, Füllmenge und Entkalken: worauf es beim Wasserkocher ankommt.",
     category: "Küche & Haushalt",
+    date: "21. Dezember 2026",
+  },
+  {
+    slug: "/blog/valentinstag-geschenke-ideen-2027/",
+    title: "Valentinstag-Geschenke 2027: Ideen nach Budget",
+    excerpt: "Schmuck, Parfüm, Süßes oder Persönliches: Geschenkideen zum Valentinstag am 14. Februar 2027, nach Budget.",
+    category: "Anlässe & Geschenke",
     date: "21. Dezember 2026",
   },
 ];
