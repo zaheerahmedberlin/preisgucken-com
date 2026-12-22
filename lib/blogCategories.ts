@@ -35,6 +35,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Betten, Sofas, Matratzen und mehr – Kaufberatung für dein Zuhause.",
     pgLink: "schlafen,sitzen,gartenmoebel,vorhaenge,leuchten",
     posts: [
+      { slug: "schuhschrank-kaufen-masse-kippschutz-guide", title: "Schuhschrank kaufen: Maße, Kippschutz und Preis pro Paar", excerpt: "Maße, Belüftung, Kippschutz und Preis pro Paar: worauf es beim Schuhschrank ankommt, mit Preisbeispielen.", date: "22. Dezember 2026", readTime: "7 Min.", pgLink: "aufbewahrung" },
+      { slug: "hochbeet-kaufen-hoehe-material-fuellung-guide", title: "Hochbeet kaufen: Höhe, Material und Füllung im Vergleich", excerpt: "Höhe, Material und Füllung: worauf es beim Hochbeet ankommt, mit Preisbeispielen aus dem Vergleich.", date: "22. Dezember 2026", readTime: "8 Min.", pgLink: "hochbeete" },
       { slug: "luftentfeuchter-kaufen-typen-groesse-guide", title: "Luftentfeuchter kaufen: Typen, Größe und Preise im Überblick", excerpt: "Granulat, Kondensation oder Adsorption: welcher Luftentfeuchter zu welchem Raum passt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "klima" },
       { slug: "heizkoerper-kaufen-typ-22-33-anschluss-guide", title: "Heizkörper kaufen: Typ 22 oder 33, Maße und Anschluss", excerpt: "Typ 22 oder 33, Bauhöhe, Anschluss und Wärmepumpe: worauf es beim Heizkörper-Kauf ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "heizkoerper" },
       { slug: "waermflasche-heizdecke-kaufen-guide", title: "Wärmflasche oder Heizdecke kaufen: Vergleich und Sicherheit", excerpt: "Wärmflasche, Wärmekissen, Heizkissen oder Heizdecke: Unterschiede, Sicherheitstipps und Preisbeispiele.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "heizkissen" },
@@ -156,6 +158,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Ordner, Schreibgeräte und Schreibtisch-Zubehör im Kaufberatungs-Check.",
     pgLink: "buero-schreibwaren",
     posts: [
+      { slug: "hoehenverstellbarer-schreibtisch-kaufen-motoren-tragkraft-guide", title: "Höhenverstellbarer Schreibtisch kaufen: Motoren, Tragkraft und Gestell", excerpt: "Ein oder zwei Motoren, Tragkraft, Höhenbereich und Gestell oder komplett: worauf es beim Steh-Sitz-Schreibtisch ankommt.", date: "22. Dezember 2026", readTime: "8 Min.", pgLink: "schreibtische" },
       { slug: "buero-grundausstattung-was-du-wirklich-brauchst", title: "Büro-Grundausstattung: Was du wirklich brauchst (und was nicht)", excerpt: "Ordner, Schreibgeräte, Klebeband und Schreibtisch-Zubehör: Womit du dein Homeoffice sinnvoll ausstattest, ohne unnötig Geld auszugeben – mit Preisvergleich.", date: "25. September 2026", readTime: "10 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "buero-schreibwaren" },
     ],
   },
@@ -204,6 +207,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Futter, Zubehör und Ausstattung für Hund und Katze im Kaufberatungs-Check.",
     pgLink: "tierbedarf",
     posts: [
+      { slug: "kaninchenstall-kaufen-groesse-winter-schutz-guide", title: "Kaninchenstall kaufen: Größe, Winter und Schutz im Überblick", excerpt: "Platzbedarf, Winterschutz und Ausbruchsicherheit: worauf es beim Kaninchenstall ankommt, mit Rechenbeispielen.", date: "22. Dezember 2026", readTime: "8 Min.", pgLink: "kleintiere-voegel" },
       { slug: "hundebett-kaufen-groesse-material-guide", title: "Hundebett kaufen: Größe messen, Material und Preise", excerpt: "Größe messen, Material und waschbare Bezüge: worauf es beim Hundebett ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "hunde" },
       { slug: "kratzbaum-kaufen-stabilitaet-hoehe-guide", title: "Kratzbaum kaufen: Stabilität, Höhe und Material im Vergleich", excerpt: "Standfläche, Sisalstämme, Höhe und Preis: worauf es beim Kratzbaum ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "katzen" },
       { slug: "haustierbedarf-online-kaufen", title: "Hunde- und Katzenbedarf online kaufen: Der Praxis-Guide", excerpt: "Futterqualität erkennen, die richtige Größe bei Betten und Geschirren finden und worauf du bei Zubehör achten solltest.", date: "18. August 2026", readTime: "8 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "tierbedarf" },

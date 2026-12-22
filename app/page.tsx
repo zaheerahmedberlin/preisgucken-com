@@ -1,24 +1,24 @@
 const latestPosts = [
   {
-    slug: "/blog/smartes-heizkoerperthermostat-kaufen-funk-adapter-guide/",
-    title: "Smartes Heizkörperthermostat kaufen: Funkstandard, Adapter und Preise",
-    excerpt: "Funkstandard, Ventil-Adapter und Preis pro Thermostat: worauf es beim smarten Heizkörperthermostat ankommt.",
-    category: "Elektronik & Technik",
-    date: "21. Dezember 2026",
+    slug: "/blog/hoehenverstellbarer-schreibtisch-kaufen-motoren-tragkraft-guide/",
+    title: "Höhenverstellbarer Schreibtisch kaufen: Motoren, Tragkraft und Gestell",
+    excerpt: "Ein oder zwei Motoren, Tragkraft, Höhenbereich und Gestell oder komplett: worauf es beim Steh-Sitz-Schreibtisch ankommt.",
+    category: "Büro & Schreibwaren",
+    date: "22. Dezember 2026",
   },
   {
-    slug: "/blog/powerbank-kaufen-kapazitaet-flugzeug-guide/",
-    title: "Powerbank kaufen: Kapazität, Ladeleistung und Mitnahme im Flugzeug",
-    excerpt: "mAh in Wh umrechnen, Flugregeln und Preis pro Kapazität: worauf es bei der Powerbank ankommt.",
-    category: "Elektronik & Technik",
-    date: "21. Dezember 2026",
-  },
-  {
-    slug: "/blog/luftentfeuchter-kaufen-typen-groesse-guide/",
-    title: "Luftentfeuchter kaufen: Typen, Größe und Preise im Überblick",
-    excerpt: "Granulat, Kondensation oder Adsorption: welcher Luftentfeuchter zu welchem Raum passt, mit Preisbeispielen.",
+    slug: "/blog/hochbeet-kaufen-hoehe-material-fuellung-guide/",
+    title: "Hochbeet kaufen: Höhe, Material und Füllung im Vergleich",
+    excerpt: "Höhe, Material und Füllung: worauf es beim Hochbeet ankommt, mit Preisbeispielen aus dem Vergleich.",
     category: "Möbel & Wohnen",
-    date: "21. Dezember 2026",
+    date: "22. Dezember 2026",
+  },
+  {
+    slug: "/blog/kaninchenstall-kaufen-groesse-winter-schutz-guide/",
+    title: "Kaninchenstall kaufen: Größe, Winter und Schutz im Überblick",
+    excerpt: "Platzbedarf, Winterschutz und Ausbruchsicherheit: worauf es beim Kaninchenstall ankommt, mit Rechenbeispielen.",
+    category: "Haustiere",
+    date: "22. Dezember 2026",
   },
 ];
 
