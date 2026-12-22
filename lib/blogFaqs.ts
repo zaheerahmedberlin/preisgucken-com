@@ -6,6 +6,30 @@
 export type Faq = { q: string; a: string };
 
 export const BLOG_FAQS: Record<string, Faq[]> = {
+  "hoehenverstellbarer-schreibtisch-kaufen-motoren-tragkraft-guide": [
+    { q: "Reicht ein Motor oder brauche ich zwei?", a: "Für einen Laptop oder leichte Aufbauten reicht oft ein Motor. Zwei Motoren laufen gleichmäßiger und tragen mehr, für schwere Aufbauten empfiehlt ein Ratgeber zwei Motoren und mindestens 80 kg Tragfähigkeit." },
+    { q: "Was bedeutet „Tischgestell“?", a: "Dann erhältst du Beine, Motor und Steuerung, aber keine Tischplatte. Ein kompletter Tisch enthält die Platte." },
+    { q: "Welcher Höhenbereich ist richtig?", a: "Ein Händler nennt 66 bis 75 cm als empfohlene Arbeitshöhe. Größere Menschen brauchen einen entsprechend größeren Verstellbereich. Miss deine Maße vor dem Kauf." },
+    { q: "Was kostet ein höhenverstellbarer Schreibtisch?", a: "Im Vergleich liegen komplette Tische bei etwa 97 bis 151 €, Gestelle mit zwei Motoren bei etwa 155 bis 165 €. Die Preise ändern sich." },
+  ],
+  "hochbeet-kaufen-hoehe-material-fuellung-guide": [
+    { q: "Welche Höhe sollte ein Hochbeet haben?", a: "Ratgeber nennen 80 bis 100 cm für Arbeit im Stehen, 60 bis 80 cm als rückenschonende Höhe und rund 40 cm für Arbeit im Sitzen." },
+    { q: "Holz oder Metall?", a: "Holz ist natürlich, verwittert aber. Witterungsbeständige Hölzer wie Lärche oder Douglasie werden empfohlen. Metall kann im Sommer sehr heiß werden und wird dann am besten innen isoliert." },
+    { q: "Womit füllt man ein Hochbeet?", a: "Typisch ist eine Schichtung aus Ästen, Laub, Kompost und Erde. Bei offenen Beeten wird oft ein engmaschiger Draht gegen Wühlmäuse verlegt." },
+    { q: "Warum sind viele „Hochbeete“ so günstig?", a: "Weil es sich oft um niedrige Pflanzkästen von etwa 16 bis 45 cm Höhe handelt. Die Maße stehen im Produkttitel." },
+  ],
+  "schuhschrank-kaufen-masse-kippschutz-guide": [
+    { q: "Wie viele Paar passen in einen Schuhschrank?", a: "Das hängt vom Modell ab. Ein Beispiel nennt etwa 16 Paar bei 111 cm Höhe und 101 cm Breite, ein anderes etwa 58 Paar bei 200 cm Höhe und 120 cm Breite. Prüfe die Maße des Produkts." },
+    { q: "Brauche ich einen Kippschutz?", a: "Bei hohen, freistehenden Schränken ja: Der Kippschutz sollte an der Wand montiert werden, besonders wenn Kinder im Haushalt leben." },
+    { q: "Wie vermeide ich Gerüche im Schuhschrank?", a: "Mit guter Luftzirkulation, zum Beispiel durch Lüftungsschlitze oder Griffaussparungen, damit feuchte Schuhe trocknen können." },
+    { q: "Was kostet ein Schuhschrank?", a: "Schuhregale und kleine Schränke liegen bei etwa 29 bis 60 €, Schränke mit Klappen bei etwa 225 bis 306 €. Die Preise ändern sich." },
+  ],
+  "kaninchenstall-kaufen-groesse-winter-schutz-guide": [
+    { q: "Wie groß muss ein Außengehege für Kaninchen sein?", a: "Das tvt-Merkblatt nennt für die Außenhaltung mindestens 6 Quadratmeter für zwei Kaninchen. Andere Quellen nennen höhere Werte. Ein Stall allein reicht dafür meist nicht." },
+    { q: "Kann ich Kaninchen im Winter draußen halten?", a: "Die tvt bewertet ganzjährige Außenhaltung als natürlich, doch die Tiere müssen sich eingewöhnen. Der Tierschutzbund nennt die Eingewöhnung ab September als zu spät. Wetterseiten schließen und gut isolieren." },
+    { q: "Was bedeutet „winterfest“ beim Stall?", a: "Der Begriff ist nicht genormt. Prüfe Dämmung, Dach und Material in der Produktbeschreibung." },
+    { q: "Was kostet ein Kaninchenstall?", a: "Im Vergleich liegen einfache Holzställe bei etwa 45 bis 75 €, große Freigehege bei bis zu etwa 265 €. Die Preise ändern sich." },
+  ],
   "smartes-heizkoerperthermostat-kaufen-funk-adapter-guide": [
     { q: "Brauche ich für ein smartes Heizkörperthermostat eine Zentrale?", a: "Bei den meisten Modellen ja, weil sie über Thread, Zigbee, DECT ULE oder 868 MHz funken. Das Eve Thermo kommt ohne eigenen Hub aus, braucht aber einen Thread-Border-Router wie den HomePod mini." },
     { q: "Passt ein smartes Thermostat an jeden Heizkörper?", a: "Viele Modelle nutzen M30×1,5. Bei anderen Ventilen, etwa M28×1,5, Oventrop mit M30×1,0 oder Vaillant, brauchst du einen Adapter. Prüfe das Ventil vor dem Kauf." },
