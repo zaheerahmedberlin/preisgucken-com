@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Damenpullover kaufen: Material, Passform, Pflege",
@@ -87,6 +88,8 @@ export default function Page() {
             figurbetont). Strick gibt in der Regel nach, aber nicht unendlich.
           </p>
         </section>
+
+        <BlogProducts slug="damenpullover-kaufen-material-pflege-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Qualität erkennen</h2>

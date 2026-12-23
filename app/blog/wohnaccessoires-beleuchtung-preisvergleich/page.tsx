@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Wohnaccessoires & Beleuchtung im Vergleich",
@@ -109,6 +110,8 @@ export default function WohnaccessoiresBeleuchtungPage() {
             Kleiderliften im Bereich von <strong>60 € bis 75 €</strong> – je nach Funktion und Material.
           </p>
         </section>
+
+        <BlogProducts slug="wohnaccessoires-beleuchtung-preisvergleich" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du beim Kauf achten solltest</h2>

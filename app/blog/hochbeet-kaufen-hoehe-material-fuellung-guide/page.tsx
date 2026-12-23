@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Hochbeet kaufen: Höhe, Material, Füllung",
@@ -83,6 +84,8 @@ export default function HochbeetKaufenPage() {
           </div>
           <p>Die Lebensdauer hängt laut einem Ratgeber maßgeblich vom Material ab. Prüfe deshalb in der Beschreibung, aus welchem Holz oder Metall das Beet besteht und ob es beschichtet ist.</p>
         </section>
+
+        <BlogProducts slug="hochbeet-kaufen-hoehe-material-fuellung-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Füllung: Das kostet mehr, als du denkst</h2>

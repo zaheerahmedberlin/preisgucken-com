@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Weihnachtsgeschenke: Ideen nach Budget",
@@ -129,6 +130,8 @@ export default function WeihnachtsgeschenkeIdeenPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="weihnachtsgeschenke-ideen-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Beispiel aus dem aktuellen Preisvergleich</h2>

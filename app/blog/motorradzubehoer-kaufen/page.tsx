@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Motorradzubehör kaufen: Worauf achten?",
@@ -134,6 +135,8 @@ export default function MotorradzubehoerKaufenPage() {
             die Passgenauigkeit zum wichtigsten Auswahlkriterium noch vor dem Preis.
           </p>
         </section>
+
+        <BlogProducts slug="motorradzubehoer-kaufen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Zubehör-Kategorien im Vergleich</h2>

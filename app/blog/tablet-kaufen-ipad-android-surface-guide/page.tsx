@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Tablet kaufen: iPad, Android oder Surface?",
@@ -82,6 +83,8 @@ export default function TabletKaufenIpadAndroidSurfaceGuidePage() {
             Stand 15. Dezember 2026, Beispiele aus dem Preisvergleich auf Preisgucken.de (u. a. 0815 DE, shifter DE), jeweils die WLAN-Variante. Die Zuordnung „typische Wahl“ ist eine Orientierung; Ausstattung und Verfügbarkeit stehen auf der Produktseite.
           </p>
         </section>
+
+        <BlogProducts slug="tablet-kaufen-ipad-android-surface-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Speicher, WLAN oder Mobilfunk</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Die richtige Kettenlänge finden",
@@ -85,6 +86,8 @@ export default function HalskettenKaufenPage() {
             <li><strong>Verlängerungskettchen:</strong> ermöglicht mehrere Trageslängen mit einer Kette</li>
           </ul>
         </section>
+
+        <BlogProducts slug="halsketten-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Material im Vergleich</h2>

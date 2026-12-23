@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Hängelampe oder Stehlampe finden",
@@ -133,6 +134,8 @@ export default function HaengelampeStehlampePage() {
             selbst getauscht werden soll.
           </p>
         </section>
+
+        <BlogProducts slug="haengelampe-oder-stehlampe-design-leuchte" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Leuchtentypen im Überblick</h2>

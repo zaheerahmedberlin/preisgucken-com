@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Kurzhanteln kaufen: Gewicht, Material, Sets",
@@ -76,6 +77,8 @@ export default function KurzhantelnKaufenPage() {
             <li><strong>Gerändelter Griff:</strong> bessere Haftung, aber etwas rauer in der Hand.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="kurzhanteln-kaufen-gewicht-material-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Feste oder verstellbare Hanteln?</h2>

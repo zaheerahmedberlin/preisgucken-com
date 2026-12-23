@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Kabel & Adapter kaufen: USB, HDMI, Netzwerk",
@@ -82,6 +83,8 @@ export default function Page() {
             <li><strong>Bildausgabe:</strong> Damit ein Bild über USB-C läuft, müssen Gerät und Kabel das unterstützen. Viele reine Ladekabel können es nicht.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="kabel-und-adapter-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">HDMI: Welche Version brauchst du?</h2>

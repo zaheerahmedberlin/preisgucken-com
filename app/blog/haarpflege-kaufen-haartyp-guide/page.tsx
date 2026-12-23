@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Haarpflege kaufen: Das passt zu deinem Haartyp",
@@ -88,6 +89,8 @@ export default function Page() {
             <li><strong>Kopfhautpflege:</strong> Peelings oder Seren für die Kopfhaut sind eine Ergänzung, kein Muss.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="haarpflege-kaufen-haartyp-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Inhaltsstoffe lesen: Was die Liste verrät</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "iPhone-Zubehör kaufen: MagSafe, Schutzglas, Ladegerät",
@@ -73,6 +74,8 @@ export default function IphoneZubehoerKaufenMagsafeLadegeraetSchutzglasPage() {
             <li><strong>Modellfrage:</strong> Nicht jedes iPhone unterstützt MagSafe. Vergleiche mit den Angaben des Herstellers.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="iphone-zubehoer-kaufen-magsafe-ladegeraet-schutzglas" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schutzglas oder Folie? Dazu Kameralinsen</h2>

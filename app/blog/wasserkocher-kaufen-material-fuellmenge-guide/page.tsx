@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Wasserkocher kaufen: Material, Größe, Kalk",
@@ -80,6 +81,8 @@ export default function WasserkocherKaufenPage() {
           <h2 className="fw-bold h4 mb-3">Füllmenge und Leistung</h2>
           <p>Üblich sind 1,5 bis 1,7 Liter, für ein bis zwei Personen reichen auch kleinere Modelle um 1 Liter. Die Wattangabe sagt vor allem etwas über die Heizgeschwindigkeit, nicht über den Gesamtverbrauch. Wichtiger ist: Koche nur die Menge, die du brauchst, denn ein Liter braucht weniger Energie als zwei.</p>
         </section>
+
+        <BlogProducts slug="wasserkocher-kaufen-material-fuellmenge-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Kalk: entkalken und Filter</h2>

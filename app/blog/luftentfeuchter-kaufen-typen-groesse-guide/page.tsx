@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Luftentfeuchter kaufen: Typen, Größe, Preise",
@@ -82,6 +83,8 @@ export default function LuftentfeuchterKaufenPage() {
           <p>Bei leicht erhöhter Feuchtigkeit empfiehlt Hornbach zunächst richtiges Lüften und Heizen. Das kostet nichts und wirkt oft schon. Ein Entfeuchter lohnt sich, wenn die Feuchte trotzdem hoch bleibt, etwa im Keller, in schlecht lüftbaren Räumen oder beim Wäschetrocknen in der Wohnung.</p>
           <p>Zu hohe Luftfeuchtigkeit kann laut heimwerker.de die Schimmelbildung begünstigen. Ein einfaches Hygrometer zeigt dir vor dem Kauf, wie feucht die Raumluft wirklich ist, und danach, ob das Gerät etwas bewirkt.</p>
         </section>
+
+        <BlogProducts slug="luftentfeuchter-kaufen-typen-groesse-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Granulat und Mini-Geräte: günstig, aber begrenzt</h2>

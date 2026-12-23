@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Fußkettchen-Trend: Länge & Material",
@@ -87,6 +88,8 @@ export default function FusskettchenKaufenPage() {
             💡 <strong>Sparfuchs-Tipp:</strong> Wasserfeste Fußkettchen sind meist in Sets mit mehreren Designs erhältlich – das lohnt sich preislich mehr als Einzelkäufe. Vergleich auf <a href="https://www.preisgucken.de" target="_blank" rel="noopener">preisgucken.de</a>.
           </div>
         </section>
+
+        <BlogProducts slug="fusskettchen-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Styling-Tipps</h2>

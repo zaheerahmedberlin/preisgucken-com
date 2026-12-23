@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Überwachungskamera kaufen: Akku oder Solar?",
@@ -131,6 +132,8 @@ export default function UeberwachungskameraKaufenPage() {
             Außenkamera zusammen — meist günstiger als zwei Einzelkameras separat zu kaufen.
           </p>
         </section>
+
+        <BlogProducts slug="ueberwachungskamera-kaufen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Kameratypen im Vergleich</h2>

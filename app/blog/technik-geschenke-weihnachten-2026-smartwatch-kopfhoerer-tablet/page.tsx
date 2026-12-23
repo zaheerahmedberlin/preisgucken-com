@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Technik-Geschenke Weihnachten 2026: Was gefragt ist",
@@ -95,6 +96,8 @@ export default function TechnikGeschenkeWeihnachten2026SmartwatchKopfhoererTable
             <li><strong>Welches Budget gilt?</strong> Gute Geschenke gibt es in jeder Preisklasse, wie die Beispiele unten zeigen.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Preisbeispiele nach Budget</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Walking Pad kaufen: Der Under-Desk-Treadmill-Guide",
@@ -114,6 +115,8 @@ export default function WalkingPadKaufenPage() {
             mit fest integrierter Laptop-Ablage liegen teils sogar unter vergleichbaren Basisversionen.
           </p>
         </section>
+
+        <BlogProducts slug="walking-pad-kaufen-under-desk-treadmill" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du vor dem Kauf achten solltest</h2>

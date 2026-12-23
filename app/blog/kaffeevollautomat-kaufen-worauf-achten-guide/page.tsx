@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Kaffeevollautomat kaufen: Worauf es ankommt",
@@ -72,6 +73,8 @@ export default function KaffeevollautomatKaufenPage() {
           <p>Das Mahlwerk zerkleinert die Bohnen frisch vor jeder Tasse. Hersteller verbauen Kegelmahlwerke aus Keramik oder Edelstahl. Wichtig im Alltag ist ein einstellbarer Mahlgrad, damit du den Kaffee auf Bohnensorte und Geschmack abstimmen kannst.</p>
           <p>Die Brühgruppe presst heißes Wasser durch das Kaffeemehl. Eine herausnehmbare Brühgruppe erleichtert die Reinigung, weil du sie unter Wasser spülen kannst. Das ist ein Praxiskriterium, das in vielen Kaufberatungen als Vorteil genannt wird.</p>
         </section>
+
+        <BlogProducts slug="kaffeevollautomat-kaufen-worauf-achten-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Reinigung und Entkalken</h2>

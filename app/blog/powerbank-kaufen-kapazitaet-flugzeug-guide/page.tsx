@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Powerbank kaufen: Kapazität, Ladeleistung, Flug",
@@ -89,6 +90,8 @@ export default function PowerbankKaufenPage() {
           </ul>
           <p>Powerbanks gehören ins Handgepäck, nie ins Aufgabegepäck. Die Wh-Angabe sollte gut lesbar auf dem Gerät stehen. Einzelne Airlines legen eigene Regeln fest, Ryanair lässt laut Berichten nur Geräte bis 100 Wh zu, und viele begrenzen die Anzahl pro Person. Lies deshalb vor dem Flug die aktuellen Bedingungen deiner Airline.</p>
         </section>
+
+        <BlogProducts slug="powerbank-kaufen-kapazitaet-flugzeug-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Ladeleistung und Anschlüsse</h2>

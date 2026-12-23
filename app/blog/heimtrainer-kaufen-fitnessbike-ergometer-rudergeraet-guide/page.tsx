@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Heimtrainer kaufen: Bike, Ergometer, Rudergerät",
@@ -84,6 +85,8 @@ export default function HeimtrainerKaufenFitnessbikeErgometerRudergeraetGuidePag
             Stand 15. Dezember 2026, Beispiele aus dem Preisvergleich auf Preisgucken.de (Aosom DE/AT). Die Zuordnung „passt, wenn“ ist eine Orientierung; Größe, Gewichtsgrenze und Ausstattung nennt die Produktseite.
           </p>
         </section>
+
+        <BlogProducts slug="heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du beim Kauf achten solltest</h2>

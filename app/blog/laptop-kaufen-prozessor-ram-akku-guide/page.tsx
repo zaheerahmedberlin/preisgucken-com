@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Laptop kaufen: Worauf es wirklich ankommt",
@@ -84,6 +85,8 @@ export default function LaptopKaufenProzessorRamAkkuGuidePage() {
             Wenn du dich für ein MacBook interessierst, hilft unser Ratgeber <a href="/blog/macbook-kaufen-air-pro-neo-guide/">MacBook kaufen: Air, Pro oder Neo</a> bei der Modellwahl.
           </p>
         </section>
+
+        <BlogProducts slug="laptop-kaufen-prozessor-ram-akku-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Die Eckdaten im Überblick</h2>

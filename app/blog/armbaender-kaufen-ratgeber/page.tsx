@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Armband kaufen: Handgelenk richtig messen",
@@ -104,6 +105,8 @@ export default function ArmbaenderKaufenPage() {
             </table>
           </div>
         </section>
+
+        <BlogProducts slug="armbaender-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Material & Verträglichkeit</h2>

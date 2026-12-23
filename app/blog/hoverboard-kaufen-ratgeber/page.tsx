@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Hoverboard kaufen: Zollgröße & Sicherheit",
@@ -109,6 +110,8 @@ export default function HoverboardKaufenPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="hoverboard-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Beispiel aus dem aktuellen Preisvergleich</h2>

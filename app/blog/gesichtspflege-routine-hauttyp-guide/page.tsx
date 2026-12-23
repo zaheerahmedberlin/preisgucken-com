@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Gesichtspflege-Routine: 4 Schritte nach Hauttyp",
@@ -123,6 +124,8 @@ export default function GesichtspflegeRoutinePage() {
             der Unterschied zu teureren Marken liegt meist eher bei Textur und Duft als bei der Grundwirkung.
           </p>
         </section>
+
+        <BlogProducts slug="gesichtspflege-routine-hauttyp-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du beim Kauf achten solltest</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Beschläge & Schlösser kaufen",
@@ -130,6 +131,8 @@ export default function BeschlaegeSchloesserKaufenPage() {
             bei Geländern die Länge (nicht die Streben-Anzahl) den größten Preisunterschied ausmacht.
           </p>
         </section>
+
+        <BlogProducts slug="beschlaege-schloesser-kaufen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Beschlagtypen im Vergleich</h2>

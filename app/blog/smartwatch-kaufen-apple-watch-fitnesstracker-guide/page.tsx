@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Smartwatch kaufen: Apple Watch oder Tracker?",
@@ -90,6 +91,8 @@ export default function SmartwatchKaufenAppleWatchFitnesstrackerGuidePage() {
             Wichtig: Kompatibilität gilt immer für das jeweilige Modell. Lies die Produktseite, bevor du kaufst, oder frage beim Verschenken nach dem Handy der beschenkten Person.
           </p>
         </section>
+
+        <BlogProducts slug="smartwatch-kaufen-apple-watch-fitnesstracker-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Die wichtigsten Kaufkriterien</h2>

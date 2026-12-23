@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Auto-Zubehör: Dachbox bis Anhängerkupplung",
@@ -83,6 +84,8 @@ export default function AutoZubehoerKaufratgeberPage() {
           </div>
           <p className="small text-muted">Wichtig: Eine nachgerüstete Anhängerkupplung muss in die Fahrzeugpapiere eingetragen werden – das übernimmt in der Regel die Fachwerkstatt bei der Montage.</p>
         </section>
+
+        <BlogProducts slug="auto-zubehoer-kaufratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Pflegeprodukte, die wirklich helfen</h2>

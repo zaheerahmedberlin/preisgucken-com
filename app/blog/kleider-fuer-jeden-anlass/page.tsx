@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Kleider für jeden Anlass: 3 Schnitte",
@@ -117,6 +118,8 @@ export default function KleiderFuerJedenAnlassPage() {
             dem Online-Preisvergleich, da eine persönliche Anprobe vor dem Kauf meist entfällt.
           </p>
         </section>
+
+        <BlogProducts slug="kleider-fuer-jeden-anlass" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Umstandskleider: Komfort mit Reserve</h2>

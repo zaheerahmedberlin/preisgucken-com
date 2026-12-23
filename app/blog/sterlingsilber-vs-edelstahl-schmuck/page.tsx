@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Sterlingsilber vs. Edelstahl",
@@ -67,6 +68,8 @@ export default function SterlingsilberVsEdelstahlPage() {
           <h2 className="fw-bold h4 mb-3">Was ist hypoallergener Edelstahl?</h2>
           <p>Chirurgischer bzw. hypoallergener Edelstahl (Surgical Steel, meist 316L) ist eine Legierung, die zwar Nickel enthält, es aber nur in sehr geringer Menge abgibt. Er läuft nicht an, ist extrem kratzfest und wird häufig in der Medizintechnik verwendet – daher auch die gute Hautverträglichkeit, selbst bei empfindlichen Ohrlöchern oder Nickelallergien.</p>
         </section>
+
+        <BlogProducts slug="sterlingsilber-vs-edelstahl-schmuck" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Direkter Vergleich</h2>

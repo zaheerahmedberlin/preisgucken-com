@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Hundebett kaufen: Größe messen, Material",
@@ -76,6 +77,8 @@ export default function HundebettKaufenPage() {
             <li><strong>Wasserdicht oder abwischbar:</strong> Praktisch für Kunstleder und bei nassen Hunden.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="hundebett-kaufen-groesse-material-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Orthopädisch, Senior und flacher Einstieg</h2>

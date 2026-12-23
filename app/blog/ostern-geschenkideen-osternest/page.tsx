@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Osternest füllen: Geschenkideen für jeden",
@@ -121,6 +122,8 @@ export default function OsternGeschenkideenPage() {
             eine einzelne große Geschenkbox — und wirken durch die Auswahl trotzdem großzügiger.
           </p>
         </section>
+
+        <BlogProducts slug="ostern-geschenkideen-osternest" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Osternest-Inhalte im Vergleich</h2>

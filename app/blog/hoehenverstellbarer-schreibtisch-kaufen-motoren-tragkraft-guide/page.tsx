@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Höhenverstellbarer Schreibtisch: Motor, Tragkraft",
@@ -72,6 +73,8 @@ export default function HoehenverstellbarerSchreibtischPage() {
           <p>Der Verstellbereich muss zu deiner Körpergröße passen. Ein Händler nennt als empfohlene Arbeitshöhe 66 bis 75 cm, größere Menschen brauchen entsprechend mehr Spielraum nach oben. Dreiteilige Beine erreichen laut einer Quelle meist einen größeren Höhenbereich als zweiteilige und sind stabiler.</p>
           <p>Miss deine Sitzhöhe und deine Ellenbogenhöhe im Sitzen und im Stehen, bevor du kaufst. Prüfe in den Daten, ob die niedrigste und die höchste Stellung zu beidem passen.</p>
         </section>
+
+        <BlogProducts slug="hoehenverstellbarer-schreibtisch-kaufen-motoren-tragkraft-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Gestell oder kompletter Tisch?</h2>

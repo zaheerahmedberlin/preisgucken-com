@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Schmuck verschenken: Der Geschenkguide",
@@ -87,6 +88,8 @@ export default function SchmuckGeschenkPage() {
             </table>
           </div>
         </section>
+
+        <BlogProducts slug="schmuck-als-geschenk-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 2: Budget-Guide</h2>

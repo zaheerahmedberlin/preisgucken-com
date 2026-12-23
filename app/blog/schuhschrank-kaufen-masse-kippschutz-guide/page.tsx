@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Schuhschrank kaufen: Maße, Kippschutz, Preise",
@@ -82,6 +83,8 @@ export default function SchuhschrankKaufenPage() {
           <p>Die Herstellerangaben zur Kapazität schwanken stark. Als Beispiel nennen Händlerseiten ein Modell mit 111 cm Höhe, 30 cm Tiefe und 101 cm Breite für etwa 16 Paar und ein 120 cm breites, 200 cm hohes Modell für etwa 58 Paar. Die Angaben sind oft nur ungefähr, deshalb zählt die Bemaßung des konkreten Produkts.</p>
           <p>Denke auch an den Bewegungsraum: Klappen und Schubladen brauchen Platz davor. In engen Fluren zählt die Öffnungstiefe mehr als die reine Schranktiefe.</p>
         </section>
+
+        <BlogProducts slug="schuhschrank-kaufen-masse-kippschutz-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Belüftung und Böden</h2>

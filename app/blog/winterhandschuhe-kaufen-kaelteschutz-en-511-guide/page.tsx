@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Winterhandschuhe kaufen: Kälteschutz, EN 511",
@@ -91,6 +92,8 @@ export default function WinterhandschuheKaufenPage() {
           </div>
           <p>Ein „X“ bedeutet, dass die Leistungsstufe nicht getestet wurde. Auf dem Handschuh steht ein Piktogramm mit den Stufen in der Reihenfolge der Prüfungen. Je höher die Zahl bei Konvektion und Kontakt, desto besser die Isolierung. Prüfe auf Verpackung oder Datenblatt, welche Stufen dein Handschuh erreicht.</p>
         </section>
+
+        <BlogProducts slug="winterhandschuhe-kaufen-kaelteschutz-en-511-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Größe: EU und Asien</h2>

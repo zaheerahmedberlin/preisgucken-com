@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "EDT oder EDP? Der Unterschied beim Parfüm",
@@ -107,6 +108,8 @@ export default function ParfuemKaufenPage() {
             Konzentrationen mit spürbar unterschiedlichem Preis verkauft wird.
           </p>
         </section>
+
+        <BlogProducts slug="parfuem-kaufen-edt-edp-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Die vier Konzentrationsstufen im Überblick</h2>

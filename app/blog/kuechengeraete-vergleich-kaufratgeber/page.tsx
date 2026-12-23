@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Küchengeräte im Vergleich",
@@ -96,6 +97,8 @@ export default function KuechengeraeteVergleichPage() {
           </div>
           <p className="mt-3">Faustregel: Wer selten backt, kommt mit Stabmixer oder Standmixer aus. Erst bei regelmäßigem Teigkneten lohnt sich die höhere Investition in eine vollwertige Küchenmaschine.</p>
         </section>
+
+        <BlogProducts slug="kuechengeraete-vergleich-kaufratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Frittieren ohne Öl: Lohnt sich eine Heißluftfritteuse?</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Heizkörper kaufen: Typ 22 oder 33, Maße, Anschluss",
@@ -88,6 +89,8 @@ export default function HeizkoerperKaufenPage() {
           </ul>
           <p>Schau vor dem Kauf nach, auf welcher Seite die Anschlüsse liegen, und miss den Abstand der Rohre. Im Zweifel hilft ein Foto der Anschlüsse im Gespräch mit dem Händler oder Installateur.</p>
         </section>
+
+        <BlogProducts slug="heizkoerper-kaufen-typ-22-33-anschluss-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Bauhöhe, Breite und Heizleistung</h2>
