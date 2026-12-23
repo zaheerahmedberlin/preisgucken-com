@@ -106,6 +106,5 @@ export const BLOG_PRODUCTS: Record<string, BlogProductConfig> = {
   "weihnachtsgeschenke-ideen-guide": { label: "Pralinen-Geschenke", q: "Pralinen Geschenk", min: 10, must: "pralin|schoko", category: "suesswaren" },
   "kurzhanteln-kaufen-gewicht-material-guide": { label: "Kurzhanteln", q: "Kurzhantel", min: 15, must: "hantel", not: "ständer|ablage" },
   "heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide": { label: "Heimtrainer", q: "Heimtrainer", min: 80, must: "heimtrainer|ergometer|bike|ruder", category: "heimtrainer", not: "matte|sattel|schoner" },
-  "fussballschuhe-kaufen-bodenbelag-guide": { label: "Fußballschuhe", q: "Fußballschuhe", min: 25, must: "fußball|fussball|\\bfg\\b|\\btf\\b", not: "socken|stollen" },
   "walking-pad-kaufen-under-desk-treadmill": { label: "Walking Pads", q: "Walking Pad", min: 80, must: "laufband|walking.?pad", not: "matte|öl|hund" },
 };
