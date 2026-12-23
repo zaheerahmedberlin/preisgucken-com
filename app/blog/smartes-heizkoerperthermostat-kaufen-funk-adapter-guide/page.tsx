@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Smartes Heizkörperthermostat: Funk, Adapter",
@@ -89,6 +90,8 @@ export default function SmartesHeizkoerperthermostatPage() {
           </ul>
           <p>Identifiziere vor dem Kauf Gewinde und Ventiltyp und gleiche beides mit der Kompatibilitätsliste des Herstellers ab. Bei sehr alten oder seltenen Ventilen rät Eve zu einem neuen Ventil mit Standardgewinde. Einzelne Adapter-Übersichten sind älter, zum Beispiel stammt die von Bosch aus 2020. Prüfe sie im Zweifel beim Hersteller.</p>
         </section>
+
+        <BlogProducts slug="smartes-heizkoerperthermostat-kaufen-funk-adapter-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Abo, App und Zusatzfunktionen</h2>

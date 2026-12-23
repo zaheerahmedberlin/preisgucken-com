@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "MacBook kaufen: Air, Pro oder Neo?",
@@ -91,6 +92,8 @@ export default function MacbookKaufenAirProNeoGuidePage() {
             <li><strong>Anschlüsse:</strong> Prüfe im Datenblatt, welche Ports vorhanden sind, und plane bei Bedarf einen Adapter ein.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="macbook-kaufen-air-pro-neo-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Konfiguration: Hier entscheidet sich der Preis</h2>

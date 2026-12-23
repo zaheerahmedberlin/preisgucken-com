@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Akkuschrauber kaufen: 12 V oder 18 V, Drehmoment",
@@ -83,6 +84,8 @@ export default function AkkuschrauberKaufenPage() {
           <p>Wichtiger als der Höchstwert ist die Einstellbarkeit. Eine Kupplung mit mehreren Drehmomentstufen verhindert, dass Schraubenköpfe abreißen oder Gewinde beschädigt werden. Achte also auf eine Drehmomentvorwahl mit vielen Stufen.</p>
           <div className="alert alert-info small">💡 <strong>Merke:</strong> Ein hoher Maximalwert nützt wenig, wenn du ihn nicht fein dosieren kannst. Für Möbelbau und Regalmontage ist ein gut einstellbares Gerät oft die bessere Wahl.</div>
         </section>
+
+        <BlogProducts slug="akkuschrauber-kaufen-12v-18v-drehmoment-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Bürstenlos, Schlagbohren, Gänge</h2>

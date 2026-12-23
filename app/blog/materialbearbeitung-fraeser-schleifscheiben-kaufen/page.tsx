@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Fräser, Trenn- und Schleifscheiben kaufen",
@@ -131,6 +132,8 @@ export default function MaterialbearbeitungKaufenPage() {
             für ungenutzte Fräser mit.
           </p>
         </section>
+
+        <BlogProducts slug="materialbearbeitung-fraeser-schleifscheiben-kaufen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Werkzeugtypen im Vergleich</h2>

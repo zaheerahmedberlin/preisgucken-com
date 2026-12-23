@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Tragbare Espressomaschine kaufen: Der Reise-Guide",
@@ -114,6 +115,8 @@ export default function TragbareEspressomaschinePage() {
             beim separaten Nachkauf.
           </p>
         </section>
+
+        <BlogProducts slug="tragbare-espressomaschine-kaufen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du vor dem Kauf achten solltest</h2>

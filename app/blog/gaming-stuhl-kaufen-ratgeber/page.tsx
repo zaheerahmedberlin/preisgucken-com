@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Gaming Stuhl kaufen: Material & Ergonomie",
@@ -123,6 +124,8 @@ export default function GamingStuhlKaufenPage() {
             Grundausstattung entscheidest.
           </p>
         </section>
+
+        <BlogProducts slug="gaming-stuhl-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du vor dem Kauf achten solltest</h2>

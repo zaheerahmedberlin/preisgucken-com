@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Babyschlafsack kaufen: Welcher TOG-Wert?",
@@ -117,6 +118,8 @@ export default function BabyschlafsackTogPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="babyschlafsack-tog-wert-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Beispiel aus dem aktuellen Preisvergleich</h2>

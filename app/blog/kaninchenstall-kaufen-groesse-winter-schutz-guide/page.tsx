@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Kaninchenstall kaufen: Größe, Winter, Schutz",
@@ -84,6 +85,8 @@ export default function KaninchenstallKaufenPage() {
           </div>
           <p>Selbst das größte Modell liegt mit rund 1,7 m² deutlich unter dem Richtwert von 6 m² für zwei Kaninchen. Plane deshalb einen zusätzlichen, gesicherten Auslauf ein, oder baue den Stall in ein größeres Gehege ein.</p>
         </section>
+
+        <BlogProducts slug="kaninchenstall-kaufen-groesse-winter-schutz-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Winter: Was Fachleute sagen</h2>

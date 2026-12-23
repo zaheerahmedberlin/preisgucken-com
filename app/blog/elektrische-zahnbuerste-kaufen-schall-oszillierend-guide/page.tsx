@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Elektrische Zahnbürste kaufen: Technik, Preise",
@@ -72,6 +73,8 @@ export default function ElektrischeZahnbuersteKaufenPage() {
           <p>Viele Ratgeber nennen die Andruckkontrolle als wichtiges Merkmal. Die Bürste warnt per Licht oder Vibration, wenn du zu stark aufdrückst. Das schützt Zahnfleisch und Zahnhälse, weil zu viel Druck auf Dauer Schäden an den Zahnhälsen begünstigen kann.</p>
           <p>Weitere nützliche Funktionen sind ein Timer, der die empfohlene Putzzeit anzeigt, und mehrere Putzprogramme. Ob du eine App-Anbindung brauchst, entscheidest du nach dem Preis: Sie bringt Komfort, verbessert das Putzen aber nicht automatisch.</p>
         </section>
+
+        <BlogProducts slug="elektrische-zahnbuerste-kaufen-schall-oszillierend-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Aufsteckbürsten und Folgekosten</h2>

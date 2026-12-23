@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Smart Home nachrüsten: So geht's",
@@ -86,6 +87,8 @@ export default function SmartHomeNachruestenPage() {
           </div>
           <p className="small text-muted">Faustregel: Wer nur wenige Geräte smart machen will, kommt mit WLAN am schnellsten ans Ziel. Wer langfristig plant, sollte auf Zigbee oder Matter setzen.</p>
         </section>
+
+        <BlogProducts slug="smart-home-nachruesten-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 2: Schalter oder Steckdosen-Adapter?</h2>

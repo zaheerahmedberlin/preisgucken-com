@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Hunde- und Katzenbedarf online kaufen",
@@ -85,6 +86,8 @@ export default function HaustierbedarfOnlineKaufenPage() {
           </div>
           <p className="small text-muted">Herstellerangaben zur Rasse sind nur eine grobe Orientierung – individuelle Maße sind immer genauer, besonders bei Mischlingen.</p>
         </section>
+
+        <BlogProducts slug="haustierbedarf-online-kaufen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Sinnvolles Zubehör für Katzen</h2>

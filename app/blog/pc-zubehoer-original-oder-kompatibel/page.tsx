@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Druckerpatronen: Original oder kompatibel?",
@@ -127,6 +128,8 @@ export default function PcZubehoerPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="pc-zubehoer-original-oder-kompatibel" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Beispiel aus dem aktuellen Preisvergleich</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Ersatzarmband für jede Smartwatch?",
@@ -145,6 +146,8 @@ export default function SmartwatchArmbandKaufenGuidePage() {
             </table>
           </div>
         </section>
+
+        <BlogProducts slug="smartwatch-armband-kaufen-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Armbandbreite richtig messen</h2>

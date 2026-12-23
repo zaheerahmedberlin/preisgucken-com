@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Büro-Grundausstattung: Was du wirklich brauchst",
@@ -110,6 +111,8 @@ export default function BueroGrundausstattungPage() {
             Anschaffung, kein wiederkehrender Kostenpunkt.
           </p>
         </section>
+
+        <BlogProducts slug="buero-grundausstattung-was-du-wirklich-brauchst" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Klebeband, Kleber & Kleinkram</h2>

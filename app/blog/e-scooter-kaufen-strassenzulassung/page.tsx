@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "E-Scooter kaufen: ABE und eKFV erklärt",
@@ -132,6 +133,8 @@ export default function EScooterKaufenPage() {
             aktuellen Modellen bereits eingepreist, nicht länger ein Kostentreiber.
           </p>
         </section>
+
+        <BlogProducts slug="e-scooter-kaufen-strassenzulassung" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">E-Scooter-Typen im Vergleich</h2>

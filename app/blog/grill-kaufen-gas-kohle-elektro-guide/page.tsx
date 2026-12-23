@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Grill kaufen: Gas, Kohle oder Elektro?",
@@ -122,6 +123,8 @@ export default function GrillKaufenPage() {
             Smart-Steuerung, nicht wegen der reinen Grillqualität.
           </p>
         </section>
+
+        <BlogProducts slug="grill-kaufen-gas-kohle-elektro-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du vor dem Kauf achten solltest</h2>

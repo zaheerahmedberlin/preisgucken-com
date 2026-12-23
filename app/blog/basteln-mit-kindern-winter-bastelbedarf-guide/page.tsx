@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Basteln mit Kindern im Winter: Bastelbedarf im Überblick",
@@ -78,6 +79,8 @@ export default function BastelnMitKindernWinterBastelbedarfGuidePage() {
             <li><strong>Papier und Karton:</strong> Malblock, Tonpapier oder Seidenpapier dienen als Grundlage für Fensterbilder, Karten und Sterne.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="basteln-mit-kindern-winter-bastelbedarf-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Bastelmaterial nach Art: Beispiele und Preise</h2>

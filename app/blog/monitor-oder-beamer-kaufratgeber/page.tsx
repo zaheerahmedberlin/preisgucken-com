@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Monitor oder Beamer? Was wirklich passt",
@@ -84,6 +85,8 @@ export default function MonitorOderBeamerPage() {
             <li><strong>Bildschirmdiagonale:</strong> 24–27 Zoll für den Schreibtisch, 32 Zoll+ nur bei ausreichendem Sitzabstand sinnvoll</li>
           </ul>
         </section>
+
+        <BlogProducts slug="monitor-oder-beamer-kaufratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Worauf es bei Beamern ankommt</h2>

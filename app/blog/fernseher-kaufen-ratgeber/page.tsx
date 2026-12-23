@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SeatingDistanceDiagram } from "@/components/PostDiagrams";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Fernseher kaufen 2026: OLED, QLED oder LED",
@@ -109,6 +110,8 @@ export default function FernseherRatgeber() {
         </table>
         <SeatingDistanceDiagram />
         <p className="small text-muted mt-2">Das ist eine Faustregel, kein Gesetz: Wer gern nah und groß sitzt, darf eine Stufe größer wählen. Miss vor dem Kauf auch Platz und Breite – ein 65-Zoll-Gerät ist knapp 1,45 Meter breit.</p>
+
+        <BlogProducts slug="fernseher-kaufen-ratgeber" />
 
         <h2 className="h4 fw-bold mt-5 mb-3" style={{ color: "#1A3A6B" }}>Auflösung, HDR und Helligkeit</h2>
         <ul>

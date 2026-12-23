@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "SSD, Festplatte oder USB-Stick kaufen",
@@ -81,6 +82,8 @@ export default function Page() {
             <li><strong>Kombination:</strong> Viele nutzen eine SSD fürs System und Programme und eine HDD für große Datenmengen.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="ssd-festplatte-usb-stick-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">SATA oder NVMe: Was passt in deinen PC?</h2>

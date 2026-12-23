@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "PC-Komponenten kaufen: CPU, RAM, SSD, Netzteil",
@@ -84,6 +85,8 @@ export default function Page() {
             <li><strong>Netzteil und Rest:</strong> Das Netzteil muss genug Leistung liefern und die Stromanschlüsse für Grafikkarte, Mainboard und Laufwerke bieten.</li>
           </ol>
         </section>
+
+        <BlogProducts slug="pc-komponenten-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Budget verteilen: Wo das Geld hingehört</h2>

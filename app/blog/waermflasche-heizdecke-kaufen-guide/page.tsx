@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Wärmflasche oder Heizdecke kaufen: Vergleich und Sicherheit",
@@ -94,6 +95,8 @@ export default function WaermflascheHeizdeckeKaufenGuidePage() {
             Ein Stoffbezug schützt die Haut vor direktem Kontakt mit der heißen Oberfläche. Bei kleinen Kindern sollte immer ein Erwachsener die Flasche befüllen und die Temperatur prüfen.
           </p>
         </section>
+
+        <BlogProducts slug="waermflasche-heizdecke-kaufen-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Wärmekissen mit Kirschkern, Raps oder Leinsamen</h2>

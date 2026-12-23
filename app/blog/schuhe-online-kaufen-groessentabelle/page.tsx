@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ShoeMeasureDiagram } from "@/components/PostDiagrams";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Schuhgröße online richtig bestimmen",
@@ -89,6 +90,8 @@ export default function SchuheOnlineKaufenPage() {
           </div>
           <p className="small text-muted">Diese Tabelle dient als Orientierung – Marken aus USA/UK weichen teils stärker von der EU-Norm ab als europäische Hersteller. Immer die Größentabelle des jeweiligen Shops prüfen.</p>
         </section>
+
+        <BlogProducts slug="schuhe-online-kaufen-groessentabelle" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Material beeinflusst die Passform</h2>

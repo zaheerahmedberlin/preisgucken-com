@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Fußballschuhe kaufen: FG, SG oder AG?",
@@ -117,6 +118,8 @@ export default function FussballschuheKaufenPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="fussballschuhe-kaufen-bodenbelag-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Beispiel aus dem aktuellen Preisvergleich</h2>
