@@ -142,6 +142,7 @@ export default function SchuheOnlineKaufenPage() {
           <h2 className="fw-bold h4 mb-3">Passform nach Schuhart</h2>
           <ul>
             <li><strong>Sport- und Laufschuhe:</strong> Der Fuß schwillt beim Laufen an und die Zehen brauchen Spielraum. Viele Läufer wählen deshalb eine halbe bis eine Nummer größer als bei Alltagsschuhen.</li>
+            <li><strong>Fußballschuhe:</strong> Sie sitzen enger als Alltagsschuhe, und die Sohle muss zum Platz passen. Mehr dazu im Ratgeber <a href="/blog/fussballschuhe-kaufen-bodenbelag-guide/">Fußballschuhe nach Bodenbelag</a>.</li>
             <li><strong>Sneaker und Alltagsschuhe:</strong> Hier gilt meist die gemessene Größe plus Zugabe, genauer Sitz an Ferse und Mittelfuß ist wichtiger als Länge allein.</li>
             <li><strong>Lederschuhe und Stiefel:</strong> Leder gibt mit der Zeit nach. Bei Stiefeln solltest du an die Socken denken, die du darin trägst.</li>
             <li><strong>Sandalen und Hausschuhe:</strong> Die Ferse sollte nicht überstehen, die Zehen nicht über den Rand ragen.</li>
