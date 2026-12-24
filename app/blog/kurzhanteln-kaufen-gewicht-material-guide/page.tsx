@@ -136,6 +136,7 @@ export default function KurzhantelnKaufenPage() {
             <li><a href="/blog/heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide/">Heimtrainer kaufen: Bike, Ergometer, Rudergerät</a></li>
             <li><a href="/blog/walking-pad-kaufen-under-desk-treadmill/">Walking Pad kaufen: Der Under-Desk-Treadmill-Guide</a></li>
             <li><a href="/blog/smartwatch-kaufen-apple-watch-fitnesstracker-guide/">Smartwatch kaufen: Apple Watch oder Tracker?</a></li>
+            <li><a href="/blog/fussballschuhe-kaufen-bodenbelag-guide/">Fußballschuhe kaufen: welche Sohle für welchen Boden?</a></li>
           </ul>
         </section>
 
