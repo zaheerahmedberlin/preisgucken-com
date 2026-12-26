@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Make-up Grundausstattung: Was du brauchst",
@@ -82,6 +83,8 @@ export default function Page() {
             <li><strong>Concealer:</strong> Etwas heller als der Teint setzt Akzente, im gleichen Ton deckt er Unebenheiten.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="make-up-grundausstattung-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Augen und Lippen: Wirkung ohne Aufwand</h2>

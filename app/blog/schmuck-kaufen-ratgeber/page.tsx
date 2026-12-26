@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Echt oder Fake? Schmuck erkennen",
@@ -85,6 +86,8 @@ export default function SchmuckKaufenPage() {
             <li><strong>Steine prüfen:</strong> Bei Zirkonia oder Glassteinen auf saubere Fassung achten, keine wackelnden Steine</li>
           </ul>
         </section>
+
+        <BlogProducts slug="schmuck-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Allergien vermeiden</h2>

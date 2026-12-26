@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Foto-Projektionsschmuck: Bild im Stein",
@@ -134,6 +135,8 @@ export default function FotoProjektionsschmuckKaufenPage() {
             einzuschätzen.
           </p>
         </section>
+
+        <BlogProducts slug="foto-projektionsschmuck-kaufen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Produkttypen im Überblick</h2>

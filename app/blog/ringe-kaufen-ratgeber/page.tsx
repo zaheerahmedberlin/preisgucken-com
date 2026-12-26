@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Ringgröße zuhause bestimmen",
@@ -92,6 +93,8 @@ export default function RingeKaufenPage() {
             💡 <strong>Sparfuchs-Tipp:</strong> Verstellbare Ringe (Open Ring) umgehen das Größenproblem komplett und eignen sich gut als Geschenk. Preisvergleich auf <a href="https://www.preisgucken.de" target="_blank" rel="noopener">preisgucken.de</a>.
           </div>
         </section>
+
+        <BlogProducts slug="ringe-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Der Stapelring-Trend</h2>

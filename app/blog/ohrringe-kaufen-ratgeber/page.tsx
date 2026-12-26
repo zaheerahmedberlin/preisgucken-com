@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Stecker, Creolen oder Dangle?",
@@ -92,6 +93,8 @@ export default function OhrringeKaufenPage() {
             <li><strong>Vergoldet:</strong> edle Optik, bei Nickelallergie auf "nickelfrei" achten</li>
           </ul>
         </section>
+
+        <BlogProducts slug="ohrringe-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Verschlussarten erklärt</h2>

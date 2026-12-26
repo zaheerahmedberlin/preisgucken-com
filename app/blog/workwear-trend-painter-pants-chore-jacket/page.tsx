@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Painter Pant oder Cargo? Workwear-Guide",
@@ -129,6 +130,8 @@ export default function WorkwearGuidePage() {
             Pullover in der gleichen Produktlinie bei etwa <strong>126 €</strong> liegen.
           </p>
         </section>
+
+        <BlogProducts slug="workwear-trend-painter-pants-chore-jacket" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Workwear-Teile im Vergleich</h2>

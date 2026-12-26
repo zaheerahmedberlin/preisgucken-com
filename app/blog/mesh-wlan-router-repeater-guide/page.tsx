@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { MeshDiagram } from "@/components/PostDiagrams";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Mesh-WLAN oder Repeater? Der Ausbau-Guide",
@@ -108,6 +109,8 @@ export default function MeshWlanGuidePage() {
             <li><strong>Nachteil:</strong> Mesh-Systeme kosten mehr als ein einfacher Repeater, für ein einzelnes Problemzimmer reicht dieser oft aus.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="mesh-wlan-router-repeater-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Die drei Lösungen im Überblick</h2>

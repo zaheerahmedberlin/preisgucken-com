@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "In-Ear, Open-Ear oder Over-Ear?",
@@ -126,6 +127,8 @@ export default function KopfhoererTypGuidePage() {
             praktisch, wenn das Case im Alltag Kratzer abbekommt, ohne gleich die ganzen Ohrhörer zu ersetzen.
           </p>
         </section>
+
+        <BlogProducts slug="kopfhoerer-typ-in-ear-open-ear-over-ear" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Kopfhörer-Typen im Vergleich</h2>

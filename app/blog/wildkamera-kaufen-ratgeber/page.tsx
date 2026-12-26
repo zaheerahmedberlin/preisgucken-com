@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Wildkamera kaufen: Worauf achten?",
@@ -84,6 +85,8 @@ export default function WildkameraKaufenPage() {
             <li><strong>Montagehöhe:</strong> Je nach Zieltier (Reh vs. Wildschwein vs. Vogel) variiert die ideale Anbringungshöhe deutlich — Herstellerangaben zur empfohlenen Höhe beachten</li>
           </ul>
         </section>
+
+        <BlogProducts slug="wildkamera-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Auflösung und Nachtsicht</h2>

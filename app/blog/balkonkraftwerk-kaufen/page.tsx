@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Balkonkraftwerk kaufen: Leistung & Speicher",
@@ -135,6 +136,8 @@ export default function BalkonkraftwerkKaufenPage() {
             die fehlende Komponente nachkaufen, statt ein komplettes Set zu bezahlen.
           </p>
         </section>
+
+        <BlogProducts slug="balkonkraftwerk-kaufen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Systemtypen im Überblick</h2>

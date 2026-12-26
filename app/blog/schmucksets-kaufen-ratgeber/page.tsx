@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Lohnt sich ein Schmuckset?",
@@ -91,6 +92,8 @@ export default function SchmucksetsKaufenPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="schmucksets-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Sets als Geschenk</h2>

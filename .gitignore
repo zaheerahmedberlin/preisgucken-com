@@ -42,3 +42,8 @@ next-env.d.ts
 
 # SEO tooling cache (preisgucken.de category snapshot)
 tools/seo/.cache/
+
+# deploy: separate build dir + previous build for rollback
+.next-build/
+.next-prev/
+.deploy-package-lock.sha

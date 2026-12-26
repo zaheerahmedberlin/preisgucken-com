@@ -35,6 +35,11 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Betten, Sofas, Matratzen und mehr – Kaufberatung für dein Zuhause.",
     pgLink: "schlafen,sitzen,gartenmoebel,vorhaenge,leuchten",
     posts: [
+      { slug: "schuhschrank-kaufen-masse-kippschutz-guide", title: "Schuhschrank kaufen: Maße, Kippschutz und Preis pro Paar", excerpt: "Maße, Belüftung, Kippschutz und Preis pro Paar: worauf es beim Schuhschrank ankommt, mit Preisbeispielen.", date: "22. Dezember 2026", readTime: "7 Min.", pgLink: "aufbewahrung" },
+      { slug: "hochbeet-kaufen-hoehe-material-fuellung-guide", title: "Hochbeet kaufen: Höhe, Material und Füllung im Vergleich", excerpt: "Höhe, Material und Füllung: worauf es beim Hochbeet ankommt, mit Preisbeispielen aus dem Vergleich.", date: "22. Dezember 2026", readTime: "8 Min.", pgLink: "hochbeete" },
+      { slug: "luftentfeuchter-kaufen-typen-groesse-guide", title: "Luftentfeuchter kaufen: Typen, Größe und Preise im Überblick", excerpt: "Granulat, Kondensation oder Adsorption: welcher Luftentfeuchter zu welchem Raum passt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "klima" },
+      { slug: "heizkoerper-kaufen-typ-22-33-anschluss-guide", title: "Heizkörper kaufen: Typ 22 oder 33, Maße und Anschluss", excerpt: "Typ 22 oder 33, Bauhöhe, Anschluss und Wärmepumpe: worauf es beim Heizkörper-Kauf ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "heizkoerper" },
+      { slug: "waermflasche-heizdecke-kaufen-guide", title: "Wärmflasche oder Heizdecke kaufen: Vergleich und Sicherheit", excerpt: "Wärmflasche, Wärmekissen, Heizkissen oder Heizdecke: Unterschiede, Sicherheitstipps und Preisbeispiele.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "heizkissen" },
       { slug: "gartengeraete-kaufen-ratgeber", title: "Gartengeräte kaufen: Akku, Kabel oder Benzin? Heckenschere, Trimmer & Bewässerung", excerpt: "Welches Gartengerät für welche Aufgabe? Antriebsarten, Akku-System, Heckenschere, Trimmer, Gebläse und Bewässerung im Überblick.", date: "4. Oktober 2026", readTime: "9 Min.", pgLink: "gartengeraete" },
       { slug: "boxspringbett-kaufen-ratgeber", title: "7 Fehler beim Boxspringbett-Kauf, die dich Geld kosten", excerpt: "Welche Größe, Härtegrad und Qualität lohnt sich wirklich? Unser Experten-Ratgeber mit Preisvergleich – spare bis zu 40% beim Kauf.", date: "20. Juli 2026", readTime: "8 Min.", featured: true, pgLink: "schlafen" },
       { slug: "sofa-kaufen-ratgeber", title: "Welches Sofa passt zu deinem Wohnzimmer? Der Entscheidungs-Guide", excerpt: "Größe, Form, Stoff – beim Sofakauf gibt es viele Entscheidungen. Wir führen dich Schritt für Schritt zum richtigen Sofa.", date: "17. Juli 2026", readTime: "10 Min.", updated: "4. Oktober 2026", pgLink: "sitzen" },
@@ -72,6 +77,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Vom Alltagslook bis zum großen Anlass – Kleidung richtig auswählen.",
     pgLink: "damenmode",
     posts: [
+      { slug: "winterhandschuhe-kaufen-kaelteschutz-en-511-guide", title: "Winterhandschuhe kaufen: Kälteschutz, EN 511 und Größen", excerpt: "Was EN 511 bedeutet, wie du Größe und Einsatz wählst und was Winterhandschuhe im Vergleich kosten.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "arbeitskleidung-arbeitsschutz,fahrradbekleidung" },
       { slug: "blusen-kaufen-schnitt-material-guide", title: "Blusen kaufen: Schnitt, Stoff und Anlass", excerpt: "Hemdbluse, Longbluse oder Blusen-Shirt: Schnitt, Stoff, Größe und festliche Kombinationen.", date: "4. Dezember 2026", readTime: "6 Min.", pgLink: "blusen" },
       { slug: "damenhosen-kaufen-passform-laenge-guide", title: "Damenhosen kaufen: Passform, Länge und Stoff", excerpt: "Slim, Straight, Wide oder Comfort Fit: So findest du Schnitt, Länge und Stoff, die zu dir und zum Anlass passen.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "damenhosen" },
       { slug: "damenpullover-kaufen-material-pflege-guide", title: "Damenpullover kaufen: Material, Passform und Pflege", excerpt: "Merino, Kaschmir oder Mischgewebe: So wählst du den passenden Pullover und pflegst Strick richtig.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "damenpullover" },
@@ -89,6 +95,13 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "TVs, Smartphones, Staubsauger und Kamerazubehör im Kaufberatungs-Check.",
     pgLink: "elektronik",
     posts: [
+      { slug: "powerbank-kaufen-kapazitaet-flugzeug-guide", title: "Powerbank kaufen: Kapazität, Ladeleistung und Mitnahme im Flugzeug", excerpt: "mAh in Wh umrechnen, Flugregeln und Preis pro Kapazität: worauf es bei der Powerbank ankommt.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "handyzubehoer" },
+      { slug: "smartes-heizkoerperthermostat-kaufen-funk-adapter-guide", title: "Smartes Heizkörperthermostat kaufen: Funkstandard, Adapter und Preise", excerpt: "Funkstandard, Ventil-Adapter und Preis pro Thermostat: worauf es beim smarten Heizkörperthermostat ankommt.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "smart-home-steuerungstechnik" },
+      { slug: "smartwatch-kaufen-apple-watch-fitnesstracker-guide", title: "Smartwatch kaufen: Apple Watch oder Tracker?", excerpt: "Smartwatch, Fitnesstracker oder Smart Ring: Kompatibilität, Akku, Abos und Preisbeispiele.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "smartwatches" },
+      { slug: "tablet-kaufen-ipad-android-surface-guide", title: "Tablet kaufen: iPad, Android oder Surface?", excerpt: "System, Speicher, WLAN oder Mobilfunk und Zubehör, plus Warnsignale bei auffällig günstigen Tablets.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "tablets" },
+      { slug: "iphone-zubehoer-kaufen-magsafe-ladegeraet-schutzglas", title: "iPhone-Zubehör kaufen: MagSafe, Schutzglas, Ladegerät", excerpt: "Passform, MagSafe, Schutzglas und USB-C-Netzteile verständlich erklärt, mit Preisbeispielen.", date: "15. Dezember 2026", readTime: "7 Min.", pgLink: "handyzubehoer,handyhuellen" },
+      { slug: "macbook-kaufen-air-pro-neo-guide", title: "MacBook kaufen: Air, Pro oder Neo?", excerpt: "Linien, Konfiguration und Preise im Vergleich, dazu Zubehör und Tipps zum Gebrauchtkauf.", date: "15. Dezember 2026", readTime: "8 Min.", pgLink: "laptops" },
+      { slug: "laptop-kaufen-prozessor-ram-akku-guide", title: "Laptop kaufen: Worauf es wirklich ankommt", excerpt: "Betriebssystem, Prozessor, RAM, SSD, Display und Akku mit aktuellen Preisbeispielen.", date: "15. Dezember 2026", readTime: "8 Min.", pgLink: "laptops,notebook-desktop-zubehoer" },
       { slug: "ssd-festplatte-usb-stick-kaufen-ratgeber", title: "SSD, Festplatte oder USB-Stick kaufen: Welcher Speicher passt?", excerpt: "SSD oder HDD, SATA oder NVMe, externe Laufwerke und USB-Sticks: Tempo, Haltbarkeit, Kapazität und eine sichere Datensicherung im Überblick.", date: "5. Oktober 2026", readTime: "9 Min.", pgLink: "speicher-laufwerke" },
       { slug: "pc-komponenten-kaufen-ratgeber", title: "PC-Komponenten kaufen: Welche Teile zusammenpassen müssen", excerpt: "CPU, Mainboard, RAM, Grafikkarte, Netzteil und Gehäuse: Kompatibilität prüfen, Budget verteilen und typische Fehler beim PC-Bau vermeiden.", date: "5. Oktober 2026", readTime: "9 Min.", pgLink: "pc-komponenten" },
       { slug: "kabel-und-adapter-kaufen-ratgeber", title: "Kabel und Adapter kaufen: USB-C, HDMI & Netzwerk richtig wählen", excerpt: "Datenrate, Ladeleistung, Zertifizierung: So findest du das passende USB-C-, HDMI- oder Netzwerkkabel und vermeidest typische Fehlkäufe.", date: "4. Oktober 2026", readTime: "8 Min.", pgLink: "kabel-adapter" },
@@ -145,6 +158,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Ordner, Schreibgeräte und Schreibtisch-Zubehör im Kaufberatungs-Check.",
     pgLink: "buero-schreibwaren",
     posts: [
+      { slug: "hoehenverstellbarer-schreibtisch-kaufen-motoren-tragkraft-guide", title: "Höhenverstellbarer Schreibtisch kaufen: Motoren, Tragkraft und Gestell", excerpt: "Ein oder zwei Motoren, Tragkraft, Höhenbereich und Gestell oder komplett: worauf es beim Steh-Sitz-Schreibtisch ankommt.", date: "22. Dezember 2026", readTime: "8 Min.", pgLink: "schreibtische" },
       { slug: "buero-grundausstattung-was-du-wirklich-brauchst", title: "Büro-Grundausstattung: Was du wirklich brauchst (und was nicht)", excerpt: "Ordner, Schreibgeräte, Klebeband und Schreibtisch-Zubehör: Womit du dein Homeoffice sinnvoll ausstattest, ohne unnötig Geld auszugeben – mit Preisvergleich.", date: "25. September 2026", readTime: "10 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "buero-schreibwaren" },
     ],
   },
@@ -163,6 +177,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Handwerkzeug, Elektrowerkzeug und Arbeitsschutz im Kaufberatungs-Check.",
     pgLink: "werkzeug-heimwerken",
     posts: [
+      { slug: "akkuschrauber-kaufen-12v-18v-drehmoment-guide", title: "Akkuschrauber kaufen: 12 V oder 18 V, Drehmoment und Akku", excerpt: "12 V oder 18 V, wie viel Drehmoment du brauchst und warum das Akkusystem zählt: Kaufhilfe mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "elektrowerkzeug" },
       { slug: "messwerkzeuge-kaufen-ratgeber", title: "Messwerkzeuge kaufen: Welches Werkzeug taugt wofür?", excerpt: "Bandmaß, Wasserwaage, Messschieber, Laser und Spannungsprüfer im Überblick: wofür sie taugen, wie genau sie sein müssen und worauf es beim Kauf ankommt.", date: "4. Oktober 2026", readTime: "9 Min.", pgLink: "messwerkzeuge" },
       { slug: "werkstatt-ausstattung-was-du-wirklich-brauchst", title: "Werkstatt ausstatten: Was du wirklich brauchst (und was nicht)", excerpt: "Womit du deine Werkstatt sinnvoll ausstattest, ohne unnötig Geld auszugeben – mit Contorion als Praxisbeispiel im Preisvergleich.", date: "14. August 2026", readTime: "10 Min.", updated: "4. Oktober 2026", featured: true, pgLink: "werkzeug-heimwerken" },
       { slug: "elektroinstallation-kaufen", title: "Elektroinstallation kaufen: Schalterprogramm, Dosentyp und Sicherheit im Überblick", excerpt: "Unterputz oder Aufputz, Schalterprogramm-Kompatibilität und Schutzkontakt — worauf es wirklich ankommt.", date: "30. August 2026", readTime: "11 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "elektroinstallation" },
@@ -177,6 +192,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Make-up, Hautpflege und natürliche Kosmetik im Kaufberatungs-Check.",
     pgLink: "kosmetik-beauty",
     posts: [
+      { slug: "elektrische-zahnbuerste-kaufen-schall-oszillierend-guide", title: "Elektrische Zahnbürste kaufen: Technik, Andruckkontrolle und Preise", excerpt: "Oszillierend-rotierend oder Schall, Andruckkontrolle und Folgekosten: worauf es bei der elektrischen Zahnbürste ankommt.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "koerperpflege" },
       { slug: "koerperpflege-kaufen-hauttyp-guide", title: "Körperpflege kaufen: Duschgel, Lotion und Öl nach Hauttyp", excerpt: "Hauttyp erkennen, Produktarten vergleichen, Inhaltsstoffe lesen und Preise pro 100 ml im Blick behalten.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "koerperpflege" },
       { slug: "make-up-grundausstattung-guide", title: "Make-up Grundausstattung: Teint, Augen und Lippen", excerpt: "Welche Basisprodukte du brauchst, wie du Farbton und Textur findest und worauf du bei Hygiene und Haltbarkeit achtest.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "make-up-gesicht" },
       { slug: "haarpflege-kaufen-haartyp-guide", title: "Haarpflege kaufen: Shampoo, Kur und Co. nach Haartyp", excerpt: "Haartyp bestimmen, Produktarten verstehen, Inhaltsstoffe lesen und Preise pro 100 ml vergleichen.", date: "13. Oktober 2026", readTime: "9 Min.", pgLink: "haarpflege" },
@@ -191,6 +207,9 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Futter, Zubehör und Ausstattung für Hund und Katze im Kaufberatungs-Check.",
     pgLink: "tierbedarf",
     posts: [
+      { slug: "kaninchenstall-kaufen-groesse-winter-schutz-guide", title: "Kaninchenstall kaufen: Größe, Winter und Schutz im Überblick", excerpt: "Platzbedarf, Winterschutz und Ausbruchsicherheit: worauf es beim Kaninchenstall ankommt, mit Rechenbeispielen.", date: "22. Dezember 2026", readTime: "8 Min.", pgLink: "kleintiere-voegel" },
+      { slug: "hundebett-kaufen-groesse-material-guide", title: "Hundebett kaufen: Größe messen, Material und Preise", excerpt: "Größe messen, Material und waschbare Bezüge: worauf es beim Hundebett ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "hunde" },
+      { slug: "kratzbaum-kaufen-stabilitaet-hoehe-guide", title: "Kratzbaum kaufen: Stabilität, Höhe und Material im Vergleich", excerpt: "Standfläche, Sisalstämme, Höhe und Preis: worauf es beim Kratzbaum ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "katzen" },
       { slug: "haustierbedarf-online-kaufen", title: "Hunde- und Katzenbedarf online kaufen: Der Praxis-Guide", excerpt: "Futterqualität erkennen, die richtige Größe bei Betten und Geschirren finden und worauf du bei Zubehör achten solltest.", date: "18. August 2026", readTime: "8 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "tierbedarf" },
     ],
   },
@@ -201,7 +220,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     pgLink: "auto-fahrzeugzubehoer",
     posts: [
       { slug: "auto-zubehoer-kaufratgeber", title: "Auto-Zubehör kaufen: Von der Dachbox bis zur Anhängerkupplung", excerpt: "Traglast, Kompatibilität und Sicherheitsnormen im Überblick – worauf es beim Kauf von Auto-Zubehör wirklich ankommt.", date: "19. August 2026", readTime: "9 Min.", updated: "4. Oktober 2026", pgLink: "auto-fahrzeugzubehoer" },
-      { slug: "e-scooter-kaufen-strassenzulassung", title: "E-Scooter kaufen: ABE und eKFV erklärt", excerpt: "Mit oder ohne Straßenzulassung? ABE, eKFV und Reichweite im Überblick – worauf es beim E-Scooter-Kauf wirklich ankommt.", date: "1. September 2026", readTime: "10 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "e-scooter" },
+      { slug: "e-scooter-blinkerpflicht-neue-regeln-2027", title: "E-Scooter 2027: Blinkerpflicht und neue Regeln ab März", excerpt: "Blinker nur für neue Modelle, neue Verkehrsregeln für alle: was sich 2027 für E-Scooter ändert.", date: "26. Dezember 2026", readTime: "4 Min.", featured: true, pgLink: "e-scooter" },
+      { slug: "e-scooter-kaufen-strassenzulassung", title: "E-Scooter kaufen 2027: Straßenzulassung, ABE und Preise", excerpt: "Mit oder ohne Straßenzulassung? ABE, eKFV und Reichweite im Überblick – worauf es beim E-Scooter-Kauf wirklich ankommt.", date: "1. September 2026", readTime: "10 Min.", updated: "26. Dezember 2026", featured: true, pgLink: "e-scooter" },
       { slug: "hoverboard-kaufen-ratgeber", title: "Hoverboard kaufen: Zollgröße, Sicherheit & Kart-Umbau erklärt", excerpt: "6,5\" oder 8,5\" Zoll, mit oder ohne Sitz? Worauf es beim Hoverboard-Kauf wirklich ankommt – Sicherheitszertifikat, Geländetauglichkeit und Preisvergleich.", date: "19. September 2026", readTime: "9 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "hoverboards" },
     ],
   },
@@ -224,6 +244,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Schulstart, Kita-Ausstattung und alles rund ums Familienleben im Kaufberatungs-Check.",
     pgLink: "baby-world",
     posts: [
+      { slug: "basteln-mit-kindern-winter-bastelbedarf-guide", title: "Basteln mit Kindern im Winter: Bastelbedarf im Überblick", excerpt: "Welche Sets und Materialien sich eignen, was sie kosten und worauf du bei Altersangabe und Kleinteilen achtest.", date: "15. Dezember 2026", readTime: "6 Min.", pgLink: "basteln-kreativbedarf" },
       { slug: "kindersitz-kaufen-i-size-guide", title: "Kindersitz kaufen: i-Size, Größen und Einbau", excerpt: "Pflicht, UN R129, Sitzarten und Einbau: worauf es beim Kindersitz ankommt.", date: "4. Dezember 2026", readTime: "7 Min.", pgLink: "kindersitze" },
       { slug: "rc-auto-flugzeug-kaufen-guide", title: "RC-Auto, Flugzeug oder Boot richtig wählen", excerpt: "Alter, 2,4 GHz, Akku und Flugregeln: ferngesteuerte Modelle mit Preisbeispielen.", date: "4. Dezember 2026", readTime: "6 Min.", pgLink: "modellbau-rc" },
       { slug: "schulstart-kita-ratgeber", title: "Schulanfang Checkliste 2026: Was dein Kind wirklich braucht", excerpt: "Schulranzen, Stifte, Babytrage & mehr: Die komplette Checkliste für Schulanfang und Kita-Start – mit Preisvergleich, damit du nicht zu viel zahlst.", date: "26. August 2026", readTime: "8 Min.", featured: true, pgLink: "taschen-koffer,buero-schreibwaren,laptops,baby-ausstattung" },
@@ -247,6 +268,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Standmixer, Toaster, Fritteusen und mehr – Kaufberatung für elektrische Küchenhelfer.",
     pgLink: "kueche",
     posts: [
+      { slug: "wasserkocher-kaufen-material-fuellmenge-guide", title: "Wasserkocher kaufen: Material, Füllmenge und Kalkschutz", excerpt: "Edelstahl, Glas oder Kunststoff, Füllmenge und Entkalken: worauf es beim Wasserkocher ankommt.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "wasserkocher" },
+      { slug: "kaffeevollautomat-kaufen-worauf-achten-guide", title: "Kaffeevollautomat kaufen: Worauf es wirklich ankommt", excerpt: "Mahlwerk, Brühgruppe, Milchsystem und Pflege: worauf es beim Kaffeevollautomaten ankommt, mit Preisbeispielen.", date: "21. Dezember 2026", readTime: "8 Min.", pgLink: "kaffeevollautomaten" },
       { slug: "kuechengeraete-vergleich-kaufratgeber", title: "Küchengeräte im Vergleich: Standmixer, Toaster, Fritteuse & Co. richtig wählen", excerpt: "Toaster oder Sandwichmaker? Standmixer oder Küchenmaschine? Kaffeevollautomat oder Kapselmaschine? Der komplette Küchengeräte-Ratgeber mit Preisvergleich.", date: "19. August 2026", readTime: "8 Min.", featured: true, pgLink: "mikrowellen,toaster,standmixer-puerierstaebe,kuechenmaschinen,fritteusen-heissluftfritteusen,kaffeevollautomaten,kochplatten-kochfelder,eierkocher,kleine-kuechengeraete,wasserkocher,kaffeemaschinen" },
       { slug: "tragbare-espressomaschine-kaufen", title: "Tragbare Espressomaschine kaufen: Der Reise-Guide", excerpt: "Ohne Steckdose, ohne Kompromiss: Wie tragbare Espressomaschinen für Camping, Van Life und Büro funktionieren und worauf du beim Kauf achten solltest – mit Preisvergleich.", date: "19. September 2026", readTime: "9 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "kaffeemaschinen" },
     ],
@@ -257,6 +280,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Muttertag, Ostern, Weihnachten und mehr – Geschenkideen nach Budget für jeden Anlass.",
     pgLink: "",
     posts: [
+      { slug: "valentinstag-geschenke-ideen-2027", title: "Valentinstag-Geschenke 2027: Ideen nach Budget", excerpt: "Schmuck, Parfüm, Süßes oder Persönliches: Geschenkideen zum Valentinstag am 14. Februar 2027, nach Budget.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "schmuck,parfuem,suesswaren" },
+      { slug: "technik-geschenke-weihnachten-2026-smartwatch-kopfhoerer-tablet", title: "Technik-Geschenke zu Weihnachten 2026: Was gefragt ist", excerpt: "Bitkom-Zahlen zu Smartwatch, Kopfhörer und Tablet, Preisbeispiele nach Budget und Last-minute-Tipps.", date: "15. Dezember 2026", readTime: "6 Min.", pgLink: "smartwatches,kopfhoerer-lautsprecher,tablets" },
       { slug: "muttertag-geschenkideen", title: "Muttertag-Geschenke: Ideen nach Budget", excerpt: "Schmuck, Kosmetik oder Schokolade? Geschenkideen für den Muttertag nach Budget – mit Preisvergleich.", date: "1. September 2026", readTime: "6 Min.", featured: true, pgLink: "schmuck,kosmetik-beauty,suesswaren" },
       { slug: "ostern-geschenkideen-osternest", title: "Osternest füllen: Geschenkideen für jeden", excerpt: "Schokolade, kleines Spielzeug oder beides? So füllst du das Osternest richtig – mit Preisvergleich.", date: "1. September 2026", readTime: "6 Min.", featured: true, pgLink: "suesswaren,spielzeug" },
       { slug: "weihnachtsgeschenke-ideen-guide", title: "Weihnachtsgeschenke: Ideen nach Budget", excerpt: "Schmuck, Kopfhörer oder Naschereien? Geschenkideen für Weihnachten nach Budget und Empfänger – mit Preisvergleich.", date: "1. September 2026", readTime: "9 Min.", updated: "4. Dezember 2026", featured: true, pgLink: "schmuck,kopfhoerer-lautsprecher,suesswaren" },
@@ -269,7 +294,9 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     description: "Fußballschuhe, Trikots und mehr – Kaufberatung für Sport und Bewegung.",
     pgLink: "sportschuhe",
     posts: [
-      { slug: "fussballschuhe-kaufen-bodenbelag-guide", title: "Fußballschuhe kaufen: FG, SG oder AG? Der Bodenbelag-Guide", excerpt: "Fester Rasen, Kunstrasen oder weicher Boden – welches Stollenmuster wirklich passt und worauf du beim Kauf achten solltest, mit Preisvergleich.", date: "9. September 2026", readTime: "7 Min.", featured: true, pgLink: "sportschuhe" },
+      { slug: "kurzhanteln-kaufen-gewicht-material-guide", title: "Kurzhanteln kaufen: Gewicht, Material und Sets im Vergleich", excerpt: "Welches Gewicht, welches Material, feste oder verstellbare Hanteln? Kaufhilfe mit Preis pro Kilogramm.", date: "21. Dezember 2026", readTime: "7 Min.", pgLink: "fitness-krafttraining" },
+      { slug: "heimtrainer-kaufen-fitnessbike-ergometer-rudergeraet-guide", title: "Heimtrainer kaufen: Bike, Ergometer, Rudergerät", excerpt: "Typen, Kaufkriterien und Preisbeispiele für den Trainingsstart zu Hause.", date: "15. Dezember 2026", readTime: "8 Min.", pgLink: "heimtrainer" },
+      { slug: "fussballschuhe-kaufen-bodenbelag-guide", title: "Fußballschuhe kaufen nach Bodenbelag: FG, AG, SG, MG, TF oder IC?", excerpt: "Welche Fußballschuhe für welchen Boden? FG, AG, SG, MG, TF und IC in einer Tabelle erklärt, mit Tipps zu Passform, Pflege und Preisvergleich.", date: "9. September 2026", readTime: "5 Min.", updated: "24. Dezember 2026", featured: true, pgLink: "sportschuhe" },
       { slug: "walking-pad-kaufen-under-desk-treadmill", title: "Walking Pad kaufen: Der Under-Desk-Treadmill-Guide", excerpt: "Gehen statt sitzen im Homeoffice: Wie du das richtige Walking Pad für unter den Schreibtisch findest – Lautstärke, Geschwindigkeit und Platzbedarf im Vergleich.", date: "19. September 2026", readTime: "11 Min.", updated: "5. Oktober 2026", featured: true, pgLink: "laufbaender" },
     ],
   },

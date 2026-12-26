@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Muttertag-Geschenke: Ideen nach Budget",
@@ -121,6 +122,8 @@ export default function MuttertagGeschenkideenPage() {
             liegt preislich oft unter einem einzelnen Mittelklasse-Geschenk — wirkt aber durchdachter.
           </p>
         </section>
+
+        <BlogProducts slug="muttertag-geschenkideen" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Geschenktypen im Vergleich</h2>

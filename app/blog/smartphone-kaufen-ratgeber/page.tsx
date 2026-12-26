@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Neues Flaggschiff oder Vorjahresmodell?",
@@ -85,6 +86,8 @@ export default function SmartphoneKaufenPage() {
             <li><strong>Software-Verarbeitung:</strong> Computational Photography macht bei ähnlicher Hardware oft den größten Unterschied</li>
           </ul>
         </section>
+
+        <BlogProducts slug="smartphone-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Akku &amp; Ladegeschwindigkeit</h2>

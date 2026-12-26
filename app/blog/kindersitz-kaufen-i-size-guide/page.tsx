@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Kindersitz kaufen: i-Size und Einbau",
@@ -83,6 +84,8 @@ export default function KindersitzKaufenPage() {
             Der ADAC empfiehlt, Kinder möglichst bis etwa zwei Jahre rückwärtsgerichtet zu befördern.
           </p>
         </section>
+
+        <BlogProducts slug="kindersitz-kaufen-i-size-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Sitzarten: Von der Babyschale bis zur Sitzerhöhung</h2>

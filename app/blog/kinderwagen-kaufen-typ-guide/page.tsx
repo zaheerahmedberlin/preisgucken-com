@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Kinderwagen kaufen: Welcher Typ passt?",
@@ -122,6 +123,8 @@ export default function KinderwagenKaufenPage() {
             mehrere Hundert Euro – lohnt sich fast immer, wenn ihr ohnehin alle drei Teile braucht.
           </p>
         </section>
+
+        <BlogProducts slug="kinderwagen-kaufen-typ-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du vor dem Kauf achten solltest</h2>

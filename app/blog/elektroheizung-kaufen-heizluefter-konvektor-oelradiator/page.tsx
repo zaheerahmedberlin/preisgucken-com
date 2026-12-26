@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Elektroheizung: Heizlüfter, Konvektor, Ölradiator",
@@ -138,6 +139,8 @@ export default function ElektroheizungKaufenPage() {
             leiser im Dauerbetrieb.
           </p>
         </section>
+
+        <BlogProducts slug="elektroheizung-kaufen-heizluefter-konvektor-oelradiator" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Was der Betrieb wirklich kostet</h2>

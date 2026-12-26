@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Welcher Vorhang taugt wofür?",
@@ -84,6 +85,8 @@ export default function VorhaengeKaufenPage() {
             <li><strong>Deckenhohe Montage:</strong> Je näher an der Decke montiert, desto weniger Licht kommt von oben herein</li>
           </ul>
         </section>
+
+        <BlogProducts slug="vorhaenge-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Die richtige Größe ausmessen</h2>

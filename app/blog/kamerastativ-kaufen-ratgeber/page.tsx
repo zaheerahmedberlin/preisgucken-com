@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Carbon oder Aluminium? Kamerastativ finden",
@@ -102,6 +103,8 @@ export default function KamerastativKaufenPage() {
             </table>
           </div>
         </section>
+
+        <BlogProducts slug="kamerastativ-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Traglast richtig einschätzen</h2>

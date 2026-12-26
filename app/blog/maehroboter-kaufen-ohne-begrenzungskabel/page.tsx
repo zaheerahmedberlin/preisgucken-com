@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Mähroboter ohne Begrenzungskabel: RTK-Guide",
@@ -117,6 +118,8 @@ export default function MaehroboterKaufenPage() {
             bei technisch identischer Mähleistung.
           </p>
         </section>
+
+        <BlogProducts slug="maehroboter-kaufen-ohne-begrenzungskabel" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Worauf du vor dem Kauf achten solltest</h2>

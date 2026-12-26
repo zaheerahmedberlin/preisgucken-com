@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Fruchtpigmente statt Chemie?",
@@ -120,6 +121,8 @@ export default function NatuerlicheKosmetikPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="natuerliche-kosmetik-fruchtpigmente" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Beispiel aus dem aktuellen Preisvergleich</h2>

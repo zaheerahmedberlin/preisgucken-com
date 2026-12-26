@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Polyrattan, Alu oder Holz? Gartenmöbel",
@@ -91,6 +92,8 @@ export default function GartenmoebелRatgeber() {
           <li><strong>Balkonmöbel:</strong> Kompakte Sets für kleinen Außenbereich. Ab 80 €.</li>
           <li><strong>Hängematten & Hängesessel:</strong> Für maximale Entspannung. Ab 40 €.</li>
         </ul>
+
+        <BlogProducts slug="gartenmoebel-kaufen-ratgeber" />
 
         <h2 className="h4 fw-bold mt-5 mb-3" style={{ color: "#1A3A6B" }}>Gartenmöbel günstig kaufen – die besten Tipps</h2>
         <ol>

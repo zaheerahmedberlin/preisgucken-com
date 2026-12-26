@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Beutellos, Akku oder Roboter?",
@@ -91,6 +92,8 @@ export default function StaubsaugerRatgeber() {
           <li><strong>Behältervolumen:</strong> Für große Wohnungen mindestens 1,5 Liter Fassungsvermögen einplanen.</li>
           <li><strong>Zubehör:</strong> Verschiedene Düsen für Teppich, Hartboden und Polster sind ein großer Vorteil.</li>
         </ul>
+
+        <BlogProducts slug="staubsauger-kaufen-ratgeber" />
 
         <h2 className="h4 fw-bold mt-5 mb-3" style={{ color: "#1A3A6B" }}>Staubsauger günstig kaufen – unsere Tipps</h2>
         <ol>

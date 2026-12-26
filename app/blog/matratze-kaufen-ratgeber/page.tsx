@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Matratze kaufen: Der richtige Härtegrad",
@@ -100,6 +101,8 @@ export default function MatratzeKaufenPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="matratze-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Die richtige Größe</h2>

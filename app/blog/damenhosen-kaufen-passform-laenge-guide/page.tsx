@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Damenhosen kaufen: Passform, Länge, Stoff",
@@ -83,6 +84,8 @@ export default function Page() {
             <li><strong>Lang:</strong> Bodennah mit Absatz oder Stiefel. Die Schrittlänge sollte zur Schuhhöhe passen.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="damenhosen-kaufen-passform-laenge-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Stoffe und Materialien</h2>

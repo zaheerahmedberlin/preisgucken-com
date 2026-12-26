@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Handyhülle kaufen: Worauf achten?",
@@ -130,6 +131,8 @@ export default function HandyhuellenKaufenPage() {
             spürbar nach oben – wer nur reinen Sturzschutz braucht, findet meist deutlich günstigere Optionen.
           </p>
         </section>
+
+        <BlogProducts slug="handyhuellen-kaufen-material-schutz" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Hüllentypen im Vergleich</h2>

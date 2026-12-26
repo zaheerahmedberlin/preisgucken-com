@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Schulanfang Checkliste 2026",
@@ -124,6 +125,8 @@ export default function SchulstartKitaRatgeber() {
 
         <h3 className="h5 fw-bold mt-4">10. Babytrage für den Übergang</h3>
         <p>Gerade in der Eingewöhnungsphase möchten viele Kinder öfter getragen statt gefahren werden. Eine Babytrage macht das möglich, ohne dass die Hände blockiert sind – praktisch auch für Geschwisterkinder, die noch nicht laufen. Preis: <strong>30–150 €</strong>.</p>
+
+        <BlogProducts slug="schulstart-kita-ratgeber" />
 
         <h2 className="h4 fw-bold mt-5 mb-3" style={{ color: "#1A3A6B" }}>Und was ist mit den Eltern?</h2>
         <p>

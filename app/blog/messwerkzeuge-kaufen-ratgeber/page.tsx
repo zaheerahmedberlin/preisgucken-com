@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Messwerkzeuge kaufen: Welches Werkzeug wofür?",
@@ -78,6 +79,8 @@ export default function Page() {
           <h2 className="fw-bold h4 mb-3">Bandmaß und Zollstock: der Alltagshelfer</h2>
           <p>Ein Bandmaß (Rollbandmaß) ist klein, handlich und für die meisten Aufgaben die erste Wahl. Maßbänder werden in drei Genauigkeitsklassen von I bis III eingeteilt, die du am Anfang der Skala ablesen kannst. Für Handwerksarbeiten, bei denen es auf Millimeter ankommt, lohnt sich Klasse II oder besser. Achte außerdem auf einen festen Haken, eine gut lesbare Skala und eine Sperre, die das Band beim Messen hält.</p>
         </section>
+
+        <BlogProducts slug="messwerkzeuge-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Laser-Entfernungsmesser: schnell und genau auf Distanz</h2>

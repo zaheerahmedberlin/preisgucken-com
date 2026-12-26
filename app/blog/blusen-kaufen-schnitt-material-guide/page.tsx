@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Blusen kaufen: Schnitt, Stoff, Anlass",
@@ -83,6 +84,8 @@ export default function BlusenKaufenPage() {
             <li><strong>Ärmellos oder 1/2-Arm:</strong> Für warme Räume oder unter Strick.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="blusen-kaufen-schnitt-material-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Stoffe: Wie fühlt sich was an?</h2>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ProjectionDiagram } from "@/components/PostDiagrams";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Heimkino einrichten: Beamer & Sound",
@@ -90,6 +91,8 @@ export default function HeimkinoEinrichtenPage() {
           </div>
           <p className="small text-muted">Für ein klassisches Heimkino im abgedunkelten Wohnzimmer reichen meist 2.000–3.000 ANSI-Lumen völlig aus – mehr Lumen bedeutet vor allem einen höheren Preis, nicht automatisch ein besseres Bild.</p>
         </section>
+
+        <BlogProducts slug="heimkino-einrichten-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 2: Laser, LED oder Lampen-Beamer?</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Körperpflege kaufen: Duschgel, Lotion & Öl",
@@ -84,6 +85,8 @@ export default function Page() {
             <li><strong>Sommer:</strong> Leichte Texturen, nach Sonne oder Meerwasser pflegen und Sonnenschutz nicht vergessen.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="koerperpflege-kaufen-hauttyp-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Inhaltsstoffe und Siegel verstehen</h2>

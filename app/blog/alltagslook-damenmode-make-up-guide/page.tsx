@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Alltagslook: Mode & Make-up kombinieren",
@@ -85,6 +86,8 @@ export default function AlltagslookDamenmodeMakeUpGuidePage() {
           </div>
           <p>Accessoires wie Schals oder Taschen sind die schnellste Möglichkeit, ein bestehendes Outfit optisch zu verändern, ohne neue Kleidungsstücke zu kaufen.</p>
         </section>
+
+        <BlogProducts slug="alltagslook-damenmode-make-up-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Everyday-Make-up — drei Zonen, die den Look tragen</h2>

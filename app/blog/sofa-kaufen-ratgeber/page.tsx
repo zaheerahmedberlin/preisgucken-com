@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Welches Sofa passt zu deinem Wohnzimmer?",
@@ -122,6 +123,8 @@ export default function SofaKaufenPage() {
             </div>
           </div>
         </section>
+
+        <BlogProducts slug="sofa-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Schritt 3: Budget festlegen</h2>

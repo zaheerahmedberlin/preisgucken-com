@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "RC-Auto & RC-Flugzeug kaufen: Ratgeber",
@@ -97,6 +98,8 @@ export default function RcKaufenPage() {
             Die Preise sind Beispiele aus dem Preisvergleich auf Preisgucken.de mit Stand 4. Dezember 2026. Preise und Verfügbarkeit ändern sich laufend, Versandkosten kommen je nach Shop hinzu. Ein Strich bedeutet, dass der Produkttitel keine Altersangabe nennt. Prüfe sie dann auf der Produktseite oder der Verpackung.
           </p>
         </section>
+
+        <BlogProducts slug="rc-auto-flugzeug-kaufen-guide" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Sechs Kriterien vor dem Kauf</h2>

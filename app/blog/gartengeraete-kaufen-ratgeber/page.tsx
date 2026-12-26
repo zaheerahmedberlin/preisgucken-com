@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BlogProducts from "@/components/BlogProducts";
 
 export const metadata: Metadata = {
   title: "Gartengeräte kaufen: Akku, Kabel oder Benzin?",
@@ -79,6 +80,8 @@ export default function Page() {
             <li><strong>Zahnabstand:</strong> Er bestimmt, wie dicke Zweige das Messer noch schneidet. Für kräftigen Wuchs brauchst du einen größeren Abstand.</li>
           </ul>
         </section>
+
+        <BlogProducts slug="gartengeraete-kaufen-ratgeber" />
 
         <section className="mb-5">
           <h2 className="fw-bold h4 mb-3">Trimmer und Motorsense: Kanten, Böschungen, hohes Gras</h2>
