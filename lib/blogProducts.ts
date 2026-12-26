@@ -86,6 +86,7 @@ export const BLOG_PRODUCTS: Record<string, BlogProductConfig> = {
   "haustierbedarf-online-kaufen": { label: "Katzentoiletten", q: "Katzentoilette", min: 20, must: "toilette|katzenklo", not: "streu\\b|matte|schaufel|eau de" },
   "auto-zubehoer-kaufratgeber": { label: "Dashcams", q: "Dash Cam", min: 30, must: "dash.?cam", not: "kabel|halter|karte|navi" },
   "e-scooter-kaufen-strassenzulassung": { label: "E-Scooter mit Straßenzulassung", q: "E-Scooter Straßenzulassung", min: 150, must: "scooter", category: "e-scooter", not: "spiegel|schloss|tasche|halter|reifen|schlauch|ladegerät|blinker|helm" },
+  "e-scooter-blinkerpflicht-neue-regeln-2027": { label: "E-Scooter mit Straßenzulassung", q: "E-Scooter Straßenzulassung", min: 150, must: "scooter", category: "e-scooter", not: "spiegel|schloss|tasche|halter|reifen|schlauch|ladegerät|blinker|helm" },
   "hoverboard-kaufen-ratgeber": { label: "Hoverboards", q: "Hoverboard", min: 80, must: "hoverboard", category: "hoverboards", not: "sitz\\b|kart\\b|tasche" },
   "basteln-mit-kindern-winter-bastelbedarf-guide": { label: "Bastelsets für Kinder", q: "Bastelset Kinder", min: 4, must: "bastel", category: "basteln-kreativbedarf" },
   "kindersitz-kaufen-i-size-guide": { label: "Kindersitze", q: "Kindersitz i-Size", min: 50, must: "sitz", category: "kindersitze", not: "bezug|schoner|unterlage|spiegel|station" },
