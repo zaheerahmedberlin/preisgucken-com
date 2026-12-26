@@ -178,6 +178,8 @@ export default function HoverboardKaufenPage() {
           </a>
         </div>
 
+        <p className="small text-muted">Mit Straßenzulassung unterwegs: <a href="/blog/e-scooter-kaufen-strassenzulassung/">E-Scooter kaufen</a> und <a href="/blog/e-scooter-blinkerpflicht-neue-regeln-2027/">die neuen E-Scooter-Regeln 2027</a>.</p>
+
         <div className="mt-5 pt-4 border-top">
           <a href="/blog/" className="text-muted text-decoration-none small">← Zurück zum Blog</a>
         </div>

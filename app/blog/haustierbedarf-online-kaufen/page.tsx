@@ -208,6 +208,8 @@ export default function HaustierbedarfOnlineKaufenPage() {
           <a href="https://www.preisgucken.de/kategorie/tierbedarf" className="btn btn-brand px-4" target="_blank" rel="noopener">Zum Tierbedarf-Preisvergleich →</a>
         </div>
 
+        <p className="small text-muted">Für Kaninchen lies auch: <a href="/blog/kaninchenstall-kaufen-groesse-winter-schutz-guide/">Kaninchenstall kaufen: Größe, Winter und Schutz</a>.</p>
+
         <div className="mt-5 pt-4 border-top">
           <a href="/blog/" className="text-muted text-decoration-none small">← Zurück zum Blog</a>
         </div>

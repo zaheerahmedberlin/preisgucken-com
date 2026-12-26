@@ -181,6 +181,8 @@ export default function ElektroheizungKaufenPage() {
           </a>
         </div>
 
+        <p className="small text-muted">Du willst einen Heizkörper an der Zentralheizung ersetzen? Dann hilft <a href="/blog/heizkoerper-kaufen-typ-22-33-anschluss-guide/">Heizkörper kaufen: Typ 22 oder 33</a>.</p>
+
         <div className="mt-5 pt-4 border-top">
           <a href="/blog/" className="text-muted text-decoration-none small">← Zurück zum Blog</a>
         </div>
