@@ -138,6 +138,7 @@ export default function HundebettKaufenPage() {
           <ul className="small">
             <li><a href="/blog/haustierbedarf-online-kaufen/">Hunde- und Katzenbedarf online kaufen: Der Praxis-Guide</a></li>
             <li><a href="/blog/kratzbaum-kaufen-stabilitaet-hoehe-guide/">Kratzbaum kaufen: Stabilität, Höhe und Material</a></li>
+            <li><a href="/blog/kaninchenstall-kaufen-groesse-winter-schutz-guide/">Kaninchenstall kaufen: Größe, Winter und Schutz</a></li>
             <li><a href="/blog/preisvergleich-tipps/">Preisvergleich richtig nutzen</a></li>
           </ul>
         </section>
